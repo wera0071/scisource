@@ -37,6 +37,12 @@ The API and worker live in [backend/app](backend/app), and the web interface liv
 
 ![SciSource library with four indexed papers](docs/interface.png)
 
+![Extracted passages and PDF page numbers in the document view](evaluation/heldout/screens/chunks.png)
+
+## Known limitations
+
+PDFs need a text layer. Scans require external OCR, and columns, tables or formulas can disrupt reading order. A citation can point to an exact passage that answers a different question. The shared library is intended for trusted users, and the background worker supports a single backend process.
+
 ## Configuration
 
 **Answer generation.** In `.env`, set `LLM_BASE_URL` to an OpenAI-compatible server URL including `/v1`, set `LLM_MODEL` to a model available on that server and provide `LLM_API_KEY` if required. The example configuration points to Ollama on the host computer. In the default `LLM_ANSWER_STYLE=extractive` mode, the model selects excerpts, then checks in a separate request whether they answer the question. The answer retains the language of the source. Set `LLM_ANSWER_STYLE=synthesis` for an answer in the model’s own words.
