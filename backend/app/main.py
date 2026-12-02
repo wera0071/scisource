@@ -1,3 +1,4 @@
+from contextlib import asynccontextmanager
 from typing import Annotated
 
 from fastapi import Depends, FastAPI
@@ -6,6 +7,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.db import Document, get_db
+from app.documents import UploadBodyLimit, router as document_router, worker
 from app.errors import install_handlers
 
 
@@ -13,7 +15,15 @@ class Health(BaseModel):
     status: str
 
 
-app = FastAPI(title="SciSource", version="1.0")
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    with worker():
+        yield
+
+
+app = FastAPI(title="SciSource", version="1.0", lifespan=lifespan)
+app.include_router(document_router, prefix="/api")
+app.add_middleware(UploadBodyLimit)
 install_handlers(app)
 
 

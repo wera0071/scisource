@@ -31,6 +31,8 @@ def install_handlers(app: FastAPI):
 
     @app.exception_handler(HTTPException)
     async def http_error(request: Request, error: HTTPException):
+        if error.detail == "upload_limit_exceeded":
+            return error_response(413, "file_too_large", "Файл превышает допустимый размер.")
         return error_response(error.status_code, "http_error", str(error.detail))
 
     @app.exception_handler(Exception)
