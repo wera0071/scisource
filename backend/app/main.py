@@ -8,6 +8,7 @@ from sqlalchemy.orm import Session
 
 from app.answers import router as answer_router
 from app.db import Document, get_db
+from app.demo import router as demo_router
 from app.documents import UploadBodyLimit, router as document_router, worker
 from app.errors import install_handlers
 from app.search import router as search_router
@@ -24,6 +25,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title="SciSource", version="1.0", lifespan=lifespan)
+app.include_router(demo_router, prefix="/api")
 app.include_router(document_router, prefix="/api")
 app.include_router(search_router, prefix="/api")
 app.include_router(answer_router, prefix="/api")
