@@ -1,1 +1,11 @@
 TASK.md
+
+.cache/
+.venv/
+node_modules/
+models/
+.env
+*.gguf
+*.bin
+*.safetensors
+TASK.md
