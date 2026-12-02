@@ -6,6 +6,7 @@ from pydantic import BaseModel
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.answers import router as answer_router
 from app.db import Document, get_db
 from app.documents import UploadBodyLimit, router as document_router, worker
 from app.errors import install_handlers
@@ -25,6 +26,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="SciSource", version="1.0", lifespan=lifespan)
 app.include_router(document_router, prefix="/api")
 app.include_router(search_router, prefix="/api")
+app.include_router(answer_router, prefix="/api")
 app.add_middleware(UploadBodyLimit)
 install_handlers(app)
 
