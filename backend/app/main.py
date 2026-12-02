@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session
 from app.db import Document, get_db
 from app.documents import UploadBodyLimit, router as document_router, worker
 from app.errors import install_handlers
+from app.search import router as search_router
 
 
 class Health(BaseModel):
@@ -23,6 +24,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="SciSource", version="1.0", lifespan=lifespan)
 app.include_router(document_router, prefix="/api")
+app.include_router(search_router, prefix="/api")
 app.add_middleware(UploadBodyLimit)
 install_handlers(app)
 
