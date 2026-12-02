@@ -1,0 +1,29 @@
+{
+  "1.5B": {
+    "13": "wrong",
+    "33": "wrong",
+    "41": "wrong",
+    "42": "wrong",
+    "49": "full"
+  },
+  "7B": {
+    "1": "full",
+    "10": "full",
+    "13": "partial",
+    "15": "wrong",
+    "26": "wrong",
+    "27": "full",
+    "30": "partial",
+    "32": "full",
+    "34": "full",
+    "35": "full",
+    "45": "full",
+    "46": "partial",
+    "47": "full",
+    "48": "full",
+    "49": "full",
+    "50": "full",
+    "51": "full",
+    "53": "full"
+  }
+}

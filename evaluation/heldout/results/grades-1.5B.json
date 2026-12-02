@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 2,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 3,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 4,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 5,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 6,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 7,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 8,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 9,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 10,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 11,
+    "document": "infrared",
+    "label": "citation_error"
+  },
+  {
+    "id": 12,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 13,
+    "document": "infrared",
+    "label": "wrong"
+  },
+  {
+    "id": 14,
+    "document": "infrared",
+    "label": "citation_error"
+  },
+  {
+    "id": 15,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 16,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 17,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 18,
+    "document": "infrared",
+    "label": "citation_error"
+  },
+  {
+    "id": 19,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 20,
+    "document": "infrared",
+    "label": "technical_error"
+  },
+  {
+    "id": 21,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 22,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 23,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 24,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 25,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 26,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 27,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 28,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 29,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 30,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 31,
+    "document": "diffraction",
+    "label": "wrong_refusal"
+  },
+  {
+    "id": 32,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 33,
+    "document": "diffraction",
+    "label": "wrong"
+  },
+  {
+    "id": 34,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 35,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 36,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 37,
+    "document": "diffraction",
+    "label": "citation_error"
+  },
+  {
+    "id": 38,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 39,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 40,
+    "document": "diffraction",
+    "label": "technical_error"
+  },
+  {
+    "id": 41,
+    "document": "random-search",
+    "label": "wrong"
+  },
+  {
+    "id": 42,
+    "document": "random-search",
+    "label": "wrong"
+  },
+  {
+    "id": 43,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 44,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 45,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 46,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 47,
+    "document": "random-search",
+    "label": "citation_error"
+  },
+  {
+    "id": 48,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 49,
+    "document": "random-search",
+    "label": "full"
+  },
+  {
+    "id": 50,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 51,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 52,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 53,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 54,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 55,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 56,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 57,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 58,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 59,
+    "document": "random-search",
+    "label": "technical_error"
+  },
+  {
+    "id": 60,
+    "document": "random-search",
+    "label": "correct_refusal"
+  }
+]
