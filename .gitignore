@@ -17,3 +17,5 @@ __pycache__/
 .ruff_cache/
 frontend/dist/
 data/
+scisource.db
+scisource.db-*

@@ -62,7 +62,9 @@ class PyMuPDFParser:
             with pymupdf.open(path) as pdf:
                 if not pdf.is_pdf or pdf.needs_pass:
                     raise DocumentProblem("PDF защищён паролем или недоступен для чтения.")
-                pages = clean_pages([page.get_text(sort=True) for page in pdf])
+                # Preserve the PDF text stream. Coordinate sorting can interleave
+                # a journal sidebar with adjacent lines in the article body.
+                pages = clean_pages([page.get_text() for page in pdf])
                 title = (pdf.metadata or {}).get("title", "").strip() or fallback_title
         except (RuntimeError, ValueError, OSError) as exc:
             raise DocumentProblem("Не удалось прочитать PDF. Проверьте целостность файла.") from exc

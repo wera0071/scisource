@@ -16,6 +16,8 @@ jobs:
     env:
       EMBEDDING_PROVIDER: hash
       DATABASE_URL: postgresql+psycopg://postgres:postgres@localhost:5432/postgres
+      TEST_SEARCH_POSTGRES_URL: postgresql+psycopg://postgres:postgres@localhost:5432/postgres
+      E2E_POSTGRES_ADMIN_URL: postgresql+psycopg://postgres:postgres@localhost:5432/postgres
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,3 +39,17 @@ jobs:
           node-version: '22'
       - run: npm ci
       - run: npm run build
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and start an empty Compose deployment
+        run: |
+          sed 's/^EMBEDDING_PROVIDER=fastembed$/EMBEDDING_PROVIDER=hash/' .env.example > .env
+          docker compose up --build -d
+      - run: python3 scripts/smoke_compose.py
+      - if: failure()
+        run: docker compose logs --tail=100
+      - if: always()
+        run: docker compose down -v
