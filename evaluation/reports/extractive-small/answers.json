@@ -1,0 +1,534 @@
+[
+  {
+    "latency_ms": 641.723916999581,
+    "answer": "corner.py: Scatterplot matrices in Python Daniel Foreman-Mackey1 1 Sagan Fellow, University of Washington DOI: 10.21105/joss.00024 Software • Review • Repository • Archive Licence Authors of JOSS papers retain copyright and release the work un- der a Creative Commons Attri- bution 4.0 International License (CC-BY). [1]\nDevelopment of corner happens on GitHub and any issues can be raised there (Foreman- Mackey 2016). corner has been used extensively in the astronomical literature and it has occasionally been cited as corner.py or using its previous name triangle.py. [2]\nHunter, John D. [3]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "11866658-5dde-4488-90d4-51fc901d99fc",
+        "document_title": "corner.py: Scatterplot matrices in Python",
+        "page": 1,
+        "chunk_id": "85a7ec82-42c1-4c16-9bab-656eee1f2217",
+        "quote": "corner.py: Scatterplot matrices in Python Daniel Foreman-Mackey1 1 Sagan Fellow, University of Washington DOI: 10.21105/joss.00024 Software • Review • Repository • Archive Licence Authors of JOSS papers retain copyright and release the work un- der a Creative Commons Attri- bution 4.0 International License (CC-BY).",
+        "file": "corner.pdf"
+      },
+      {
+        "label": "[2]",
+        "document_id": "11866658-5dde-4488-90d4-51fc901d99fc",
+        "document_title": "corner.py: Scatterplot matrices in Python",
+        "page": 1,
+        "chunk_id": "85a7ec82-42c1-4c16-9bab-656eee1f2217",
+        "quote": "Development of corner happens on GitHub and any issues can be raised there (Foreman- Mackey 2016). corner has been used extensively in the astronomical literature and it has occasionally been cited as corner.py or using its previous name triangle.py.",
+        "file": "corner.pdf"
+      },
+      {
+        "label": "[3]",
+        "document_id": "11866658-5dde-4488-90d4-51fc901d99fc",
+        "document_title": "corner.py: Scatterplot matrices in Python",
+        "page": 1,
+        "chunk_id": "44050fb6-eaf3-48f3-85d7-3e500093e8db",
+        "quote": "Hunter, John D.",
+        "file": "corner.pdf"
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 626.1321669999234,
+    "cost": null,
+    "question": "Which plotting library does corner use?",
+    "expected": [
+      {
+        "file": "corner.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 1440.859499999533,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 1425.4930000006425,
+    "cost": null,
+    "question": "Какие проекции выборки позволяют увидеть ковариации?",
+    "expected": [
+      {
+        "file": "corner.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 445.5283340003007,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 424.3183749995296,
+    "cost": null,
+    "question": "Для каких симуляций исходно выбрали настройки corner?",
+    "expected": [
+      {
+        "file": "corner.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 624.8892500007059,
+    "answer": "Originally, emcee implemented the affine-invariant “stretch move” proposed by Goodman & Weare (2010), but there are other ensemble proposals that can get better performance for certain applications. emcee now includes implementations of several other ensemble moves and an interface for defining custom proposals. [1]\nThe implemented moves include: • The “stretch move” proposed by Goodman & Weare (2010), Foreman-Mackey et al., (2019). emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC. [2]\nSince emcee’s release, other libraries have been developed with similar interfaces, such as dynesty (Speagle, 2019). [3]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 1,
+        "chunk_id": "c89eb573-e3f4-420c-a4cb-6a0310436459",
+        "quote": "Originally, emcee implemented the affine-invariant “stretch move” proposed by Goodman & Weare (2010), but there are other ensemble proposals that can get better performance for certain applications. emcee now includes implementations of several other ensemble moves and an interface for defining custom proposals.",
+        "file": "emcee.pdf"
+      },
+      {
+        "label": "[2]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 1,
+        "chunk_id": "c89eb573-e3f4-420c-a4cb-6a0310436459",
+        "quote": "The implemented moves include: • The “stretch move” proposed by Goodman & Weare (2010), Foreman-Mackey et al., (2019). emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC.",
+        "file": "emcee.pdf"
+      },
+      {
+        "label": "[3]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 1,
+        "chunk_id": "c5dce251-ca5b-4d9a-8da2-83f9b7fc8c35",
+        "quote": "Since emcee’s release, other libraries have been developed with similar interfaces, such as dynesty (Speagle, 2019).",
+        "file": "emcee.pdf"
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 604.2876669998805,
+    "cost": null,
+    "question": "What class of Monte Carlo samplers does emcee implement?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 677.9742909993729,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 659.3675419999272,
+    "cost": null,
+    "question": "Почему интерфейс emcee удобен для реалистичных физических моделей?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 1110.033250000015,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 1090.1200829994195,
+    "cost": null,
+    "question": "When was emcee first released?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 623.0590840004879,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 607.3159999996278,
+    "cost": null,
+    "question": "Which ensemble moves are listed across the emcee v3 feature description?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1
+      },
+      {
+        "file": "emcee.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "latency_ms": 576.6563329998462,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 559.0892919999533,
+    "cost": null,
+    "question": "What illumination geometry produces an SLI profile?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 1285.6320419996337,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 1270.7903329992405,
+    "cost": null,
+    "question": "Какого пространственного разрешения достигает Scattered Light Imaging?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 2355.0287910002226,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2337.2684169999047,
+    "cost": null,
+    "question": "Up to how many crossing fiber bundles can SLIX resolve directions for in the described maps?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 1169.0439160001915,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 1146.1669999998776,
+    "cost": null,
+    "question": "Why can coarse angular sampling distort a peak position, and how is it corrected in Figure 1?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1
+      },
+      {
+        "file": "slix.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "latency_ms": 652.5482080005531,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 636.112874999526,
+    "cost": null,
+    "question": "What is the measured speedup of emcee on an RTX 4090?",
+    "expected": []
+  },
+  {
+    "latency_ms": 697.5692910000362,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 679.7901669997373,
+    "cost": null,
+    "question": "Какой формат DICOM поддерживает экспорт SLIX?",
+    "expected": []
+  },
+  {
+    "latency_ms": 682.4699589997181,
+    "answer": "rature and it has occasionally been cited as corner.py or using its previous name triangle.py. [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "11866658-5dde-4488-90d4-51fc901d99fc",
+        "document_title": "corner.py: Scatterplot matrices in Python",
+        "page": 1,
+        "chunk_id": "44050fb6-eaf3-48f3-85d7-3e500093e8db",
+        "quote": "rature and it has occasionally been cited as corner.py or using its previous name triangle.py.",
+        "file": "corner.pdf"
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 663.061082999775,
+    "cost": null,
+    "question": "Which macOS release ended official support for triangle.py?",
+    "expected": []
+  },
+  {
+    "latency_ms": 744.1458749999583,
+    "answer": "hopit: An R Package for Analysis of Reporting Behavior Using Generalized Ordered Probit Models Maciej J. [1]\nThe hopit package provides versatile methods for fitting and analyzing ordered response data in the context of heterogeneity in self reporting behavior. [2]\nIn each of the bootstrap repetitions, a set of new model coefficients is drawn from the multivariate normal distribution, assuming the originally estimated model coefficients as a mean and using the model estimated variance-covariance matrix. [3]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "10d9d1ac-90c1-4d3e-afd1-b36db23231cb",
+        "document_title": "hopit: An R Package for Analysis of Reporting Behavior Using Generalized Ordered Probit Models",
+        "page": 1,
+        "chunk_id": "d39d6dd2-0928-49aa-a1fd-3a92e03842eb",
+        "quote": "hopit: An R Package for Analysis of Reporting Behavior Using Generalized Ordered Probit Models Maciej J.",
+        "file": "hopit.pdf"
+      },
+      {
+        "label": "[2]",
+        "document_id": "10d9d1ac-90c1-4d3e-afd1-b36db23231cb",
+        "document_title": "hopit: An R Package for Analysis of Reporting Behavior Using Generalized Ordered Probit Models",
+        "page": 1,
+        "chunk_id": "d39d6dd2-0928-49aa-a1fd-3a92e03842eb",
+        "quote": "The hopit package provides versatile methods for fitting and analyzing ordered response data in the context of heterogeneity in self reporting behavior.",
+        "file": "hopit.pdf"
+      },
+      {
+        "label": "[3]",
+        "document_id": "10d9d1ac-90c1-4d3e-afd1-b36db23231cb",
+        "document_title": "hopit: An R Package for Analysis of Reporting Behavior Using Generalized Ordered Probit Models",
+        "page": 4,
+        "chunk_id": "3f5ef721-47dd-48a4-bd55-0f29f2590d55",
+        "quote": "In each of the bootstrap repetitions, a set of new model coefficients is drawn from the multivariate normal distribution, assuming the originally estimated model coefficients as a mean and using the model estimated variance-covariance matrix.",
+        "file": "hopit.pdf"
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 724.4473749997269,
+    "cost": null,
+    "question": "Какая точность hopit получена на наборе ImageNet?",
+    "expected": []
+  },
+  {
+    "latency_ms": 713.0281250001644,
+    "answer": "By default emcee saves its results in memory (as in the original implementation), but it now also includes a HDFBackend class that serializes the chain to disk using h5py. [1]\nThe most important new feature included in the version 3.0 release of emcee is the new moves interface. [2]\nThe implemented moves include: • The “stretch move” proposed by Goodman & Weare (2010), Foreman-Mackey et al., (2019). emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC. [3]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 1,
+        "chunk_id": "c89eb573-e3f4-420c-a4cb-6a0310436459",
+        "quote": "By default emcee saves its results in memory (as in the original implementation), but it now also includes a HDFBackend class that serializes the chain to disk using h5py.",
+        "file": "emcee.pdf"
+      },
+      {
+        "label": "[2]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 1,
+        "chunk_id": "c89eb573-e3f4-420c-a4cb-6a0310436459",
+        "quote": "The most important new feature included in the version 3.0 release of emcee is the new moves interface.",
+        "file": "emcee.pdf"
+      },
+      {
+        "label": "[3]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 1,
+        "chunk_id": "c89eb573-e3f4-420c-a4cb-6a0310436459",
+        "quote": "The implemented moves include: • The “stretch move” proposed by Goodman & Weare (2010), Foreman-Mackey et al., (2019). emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC.",
+        "file": "emcee.pdf"
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 697.6152090001051,
+    "cost": null,
+    "question": "Какая библиотека самая быстрая?",
+    "expected": []
+  },
+  {
+    "latency_ms": 892.3955840000417,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 875.6602499997825,
+    "cost": null,
+    "question": "What is the optimal parameter value for the model?",
+    "expected": []
+  },
+  {
+    "latency_ms": 780.1020410006458,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 765.5380830001377,
+    "cost": null,
+    "question": "Какие языки программирования использованы для реализации hopit?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 2052.3211250001623,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2032.5880829996095,
+    "cost": null,
+    "question": "What do respondents map onto the discrete survey scale when they rate their own health?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 784.6250000002328,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 762.1682499993767,
+    "cost": null,
+    "question": "Какие особенности респондента, помимо культурных различий, могут влиять на выбор порогов между категориями шкалы?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 628.883374999532,
+    "answer": "When the dependent reported ordered variable is self-rated health status, then the first set of variables – i.e., health variables – assess specific aspects of individuals’ health, such as measures of chronic conditions, mobility, difficulties with a range of daily activities, grip strength, anthropometric characteristics, and lifestyle behaviors. [1]\nUsing the second set of independent variables (threshold variables), the model also adjusts for differences across socio-demographic and cultural groups, such as [2]\nor other status across individuals, the standardized coefficients (disability weights for health case), are computed for an average individual in the study population. poor mobility IADL problems very poor grip respiratory problems heart attack or stroke other diseases diabetes depression obese hypertension high cholesterol 0.00 0.05 0.10 0.15 Disability weight Figure 2: Disability weights for the fitted model. [3]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "10d9d1ac-90c1-4d3e-afd1-b36db23231cb",
+        "document_title": "hopit: An R Package for Analysis of Reporting Behavior Using Generalized Ordered Probit Models",
+        "page": 1,
+        "chunk_id": "0b0087fb-e522-4572-9c2d-61224d9f37e4",
+        "quote": "When the dependent reported ordered variable is self-rated health status, then the first set of variables – i.e., health variables – assess specific aspects of individuals’ health, such as measures of chronic conditions, mobility, difficulties with a range of daily activities, grip strength, anthropometric characteristics, and lifestyle behaviors.",
+        "file": "hopit.pdf"
+      },
+      {
+        "label": "[2]",
+        "document_id": "10d9d1ac-90c1-4d3e-afd1-b36db23231cb",
+        "document_title": "hopit: An R Package for Analysis of Reporting Behavior Using Generalized Ordered Probit Models",
+        "page": 1,
+        "chunk_id": "0b0087fb-e522-4572-9c2d-61224d9f37e4",
+        "quote": "Using the second set of independent variables (threshold variables), the model also adjusts for differences across socio-demographic and cultural groups, such as",
+        "file": "hopit.pdf"
+      },
+      {
+        "label": "[3]",
+        "document_id": "10d9d1ac-90c1-4d3e-afd1-b36db23231cb",
+        "document_title": "hopit: An R Package for Analysis of Reporting Behavior Using Generalized Ordered Probit Models",
+        "page": 3,
+        "chunk_id": "5ee8835a-74f7-4e90-822a-cd3fae691513",
+        "quote": "or other status across individuals, the standardized coefficients (disability weights for health case), are computed for an average individual in the study population. poor mobility IADL problems very poor grip respiratory problems heart attack or stroke other diseases diabetes depression obese hypertension high cholesterol 0.00 0.05 0.10 0.15 Disability weight Figure 2: Disability weights for the fitted model.",
+        "file": "hopit.pdf"
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 608.0384169999888,
+    "cost": null,
+    "question": "How do grip strength and education play different roles in the two sets of predictors for self-rated health?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1
+      },
+      {
+        "file": "hopit.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "latency_ms": 1022.7858750004089,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 1001.3399579993347,
+    "cost": null,
+    "question": "How is a health coefficient converted into a disability weight and whose experience do these weights represent?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 2
+      },
+      {
+        "file": "hopit.pdf",
+        "page": 3
+      }
+    ]
+  }
+]

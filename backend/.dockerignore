@@ -2,3 +2,6 @@ __pycache__
 *.db
 data
 .pytest_cache
+models
+.env
+*.db-*

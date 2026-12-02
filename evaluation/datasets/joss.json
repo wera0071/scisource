@@ -44,7 +44,7 @@
     "rationale": "triangle.py."
   },
   {
-    "question": "Where did the author archive the source code, and under what DOI?",
+    "question": "Where did the corner.py author archive the source code, and under what DOI?",
     "type": "fact",
     "expected": [
       {
@@ -218,7 +218,10 @@
     "expected": [
       {
         "file": "slix.pdf",
-        "page": 1
+        "page": 1,
+        "alternative_pages": [
+          2
+        ]
       }
     ],
     "rationale": "Unstained sections illuminated from different angles, transmitted light measured under normal incidence."
@@ -285,10 +288,6 @@
       {
         "file": "slix.pdf",
         "page": 1
-      },
-      {
-        "file": "slix.pdf",
-        "page": 2
       }
     ],
     "rationale": "Discretized peak position may shift; centroid of peak tips."

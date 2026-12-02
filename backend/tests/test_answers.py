@@ -103,3 +103,53 @@ def test_injected_document_is_data():
     assert json.loads(user["content"])["sources"] == [{"source": 1, "text": attack}]
     with pytest.raises(ValueError):
         validate_answer(json.dumps({"status": "answered", "claims": [CLAIM]}), [hit])
+
+
+def test_extractive_adapter_never_renders_model_prose(monkeypatch):
+    from app.llm import expand_selection
+
+    hit = Hit(chunk_id="chunk", document_id="doc", document_title="title", text=PASSAGE,
+              page=2, mode="dense", score=1)
+
+    def complete(url, *, json, **_):
+        assert json["messages"][0]["role"] == "system"
+        selection = '"id": 1' in json["messages"][1]["content"]
+        content = '{"ids":[1]}' if selection else '{"supported":true}'
+        return httpx.Response(200, request=httpx.Request("POST", url),
+                              json={"choices": [{"message": {"content": content}}]})
+
+    monkeypatch.delenv("LLM_ANSWER_STYLE", raising=False)
+    monkeypatch.setattr(httpx, "post", complete)
+    reply = ChatProvider().complete("Where does quasar radiation come from?", [hit])
+    answer, citations = validate_answer(reply.content, [hit])
+    assert answer == PASSAGE + " [1]" and citations[0].quote == PASSAGE
+    for invalid in ('{"ids":[0]}', '{"ids":[2]}', '{"ids":[true]}', '{"ids":[1],"text":"forged"}'):
+        with pytest.raises(ValueError):
+            expand_selection(invalid, [(1, PASSAGE)])
+    empty = expand_selection('{"ids":[]}', [(1, PASSAGE)])
+    assert validate_answer(empty, [hit]) == (INSUFFICIENT, [])
+
+
+def test_synthesis_adapter(monkeypatch):
+    content = json.dumps({"status": "answered", "claims": [CLAIM]})
+
+    def complete(url, *, json, **_):
+        assert '"sources"' in json["messages"][1]["content"]
+        return httpx.Response(200, request=httpx.Request("POST", url),
+                              json={"choices": [{"message": {"content": content}}]})
+
+    monkeypatch.setenv("LLM_ANSWER_STYLE", "synthesis")
+    monkeypatch.setattr(httpx, "post", complete)
+    assert ChatProvider().complete("question", []).content == content
+
+
+def test_extractive_review_rejects_irrelevant_real_quote(monkeypatch):
+    hit = Hit(chunk_id="chunk", document_id="doc", document_title="title", text=PASSAGE,
+              page=2, mode="dense", score=1)
+    replies = iter([Reply('{"ids":[1]}', 0.1), Reply('{"supported":false}', 0.2)])
+    monkeypatch.setenv("LLM_ANSWER_STYLE", "extractive")
+    provider = ChatProvider()
+    monkeypatch.setattr(provider, "_chat", lambda messages: next(replies))
+    reply = provider.complete("What is their temperature?", [hit])
+    assert validate_answer(reply.content, [hit]) == (INSUFFICIENT, [])
+    assert reply.cost == pytest.approx(0.3)

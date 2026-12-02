@@ -25,4 +25,4 @@ def test_dataset_covers_existing_pages_and_diverse_questions():
         assert item.rationale.strip()
         for source in item.expected:
             with pymupdf.open(demo_dir() / source.file) as doc:
-                assert 1 <= source.page <= len(doc)
+                assert all(1 <= page <= len(doc) for page in [source.page, *source.alternative_pages])

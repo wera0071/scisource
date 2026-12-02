@@ -25,8 +25,19 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements-dev.txt
       - run: alembic upgrade head
-      - run: ruff check app tests
+      - run: ruff check app tests alembic
       - run: pytest -q
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run desktop and mobile user flows
+        working-directory: frontend
+        env:
+          TEST_PYTHON: python
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium --only-shell
+          npm run test:ui
   frontend:
     runs-on: ubuntu-latest
     defaults:

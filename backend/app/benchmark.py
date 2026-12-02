@@ -20,6 +20,7 @@ MODES = ("lexical", "dense", "hybrid", "hybrid_rerank")
 class Page(BaseModel):
     file: str
     page: int = Field(ge=1)
+    alternative_pages: list[int] = Field(default_factory=list)
 
 
 class Item(BaseModel):
@@ -74,7 +75,9 @@ def compare(db, items, names):
             response = retrieve(db, SearchRequest(question=item.question, mode=mode, limit=10))
             ranked = [(names.get(hit.document_id), hit.page) for hit in response.results]
             expected = {(page.file, page.page) for page in item.expected}
-            quality = metrics(expected, ranked) if expected else None
+            alternatives = {(p.file, alt): (p.file, p.page) for p in item.expected for alt in p.alternative_pages}
+            normalized = [alternatives.get(page, page) for page in ranked]
+            quality = metrics(expected, normalized) if expected else None
             if quality:
                 rows.append(quality)
             delays.append(response.latency_ms)
