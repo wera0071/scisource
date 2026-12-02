@@ -1,0 +1,424 @@
+[
+  {
+    "latency_ms": 1612.1109999994587,
+    "answer": "corner uses matplotlib [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "31ebe650-4a44-44bb-9d79-4904552f6eb1",
+        "document_title": "corner.py: Scatterplot matrices in Python",
+        "page": 1,
+        "chunk_id": "367088a7-dad3-48dc-a0eb-38b22dfe336c",
+        "quote": "corner was originally conceived to copyright and release the work un- display the results of Markov Chain Monte Carlo simulations and the defaults are chosen der a Creative Commons Attri- with this application in mind but it can be used for displaying many qualitatively different bution 4.0 International License samples. (CC-BY). Development of corner happens on GitHub and any issues can be raised there (Foreman- Mackey 2016). corner has been used extensively in the astronomical literature and it has occasionally been cited as corner.py or using its previous name triangle.py. The source code for corner has been archived to Zenodo and it has",
+        "file": "corner.pdf"
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 1595.2699580002445,
+    "cost": null,
+    "question": "Which plotting library does corner use?",
+    "expected": [
+      {
+        "file": "corner.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 723.2193330000882,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 709.5996250000098,
+    "cost": null,
+    "question": "Какие проекции выборки позволяют увидеть ковариации?",
+    "expected": [
+      {
+        "file": "corner.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 1040.0337089995446,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 1025.759707999896,
+    "cost": null,
+    "question": "Для каких симуляций исходно выбрали настройки corner?",
+    "expected": [
+      {
+        "file": "corner.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 3242.574791000152,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3227.5756250000995,
+    "cost": null,
+    "question": "What class of Monte Carlo samplers does emcee implement?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 9270.685041999968,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 9254.153625000072,
+    "cost": null,
+    "question": "Почему интерфейс emcee удобен для реалистичных физических моделей?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 2033.1240419991445,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2014.5702500003608,
+    "cost": null,
+    "question": "When was emcee first released?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 4814.15829099933,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 4790.858584000489,
+    "cost": null,
+    "question": "Which ensemble moves are listed across the emcee v3 feature description?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1
+      },
+      {
+        "file": "emcee.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "latency_ms": 694.0552919995753,
+    "answer": "(180 +/- 35)° [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "956bdc4b-6752-4d28-aa6d-9d6b4238b2f0",
+        "document_title": "SLIX: A Python package for fully automated evaluation of Scattered Light Imaging measurements on brain tissue",
+        "page": 2,
+        "chunk_id": "bde5fbc5-0dd9-4e63-b079-b97b6d247885",
+        "quote": "(180 +/- 35)°",
+        "file": "slix.pdf"
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 671.0225409997292,
+    "cost": null,
+    "question": "What illumination geometry produces an SLI profile?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 3026.437917000294,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3007.3477910000292,
+    "cost": null,
+    "question": "Какого пространственного разрешения достигает Scattered Light Imaging?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 603.3082499998272,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 581.2419999992926,
+    "cost": null,
+    "question": "Up to how many crossing fiber bundles can SLIX resolve directions for in the described maps?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 4600.728374999562,
+    "answer": "Coarse angular sampling can distort a peak position by not accurately measuring the peak's height relative to neighboring minima. This is corrected by computing the centroid of the peak tip, which accounts for discretization artifacts. Figure 1 shows the corrected peak positions and direction angles of the nerve fibers. The peak distance is also corrected to account for the distance between two prominent peaks. The peak prominence is normalized by the average of the profile to account for noise or details in the fiber structure. The in-plane fiber orientations are visualized to show the crossing nerve fibers in the center. [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "956bdc4b-6752-4d28-aa6d-9d6b4238b2f0",
+        "document_title": "SLIX: A Python package for fully automated evaluation of Scattered Light Imaging measurements on brain tissue",
+        "page": 2,
+        "chunk_id": "8d210fd0-1aaa-49ee-8ba0-e07310978b4a",
+        "quote": "The peak width (dark blue) is determined as the full width of the peak at a height corresponding to the peak height minus half of the peak prominence. The determined positions of the peaks (vertical lines) have been slightly corrected by computing the centroid of the peak tip as described in Menzel, Reuter, et al. (2020), Appx. B to account for discretization artifacts. Only prominent peaks, i.e. peaks with a prominence above 8% of the total signal amplitude (max - min), are used for further evaluation (green/magenta lines). Peaks with lower prominences (cyan line) are expected to be caused by noise or details in the fiber structure that are not of interest (for derivation see Menzel, Reuter, et al. (2020), Appx. A). The fiber direction angles φ1 and φ2 are computed from the mid positions of prominent peak pairs with a pair-wise distance of (180 +/- 35)°. (c) SLI profile measured in steps of 1° (orange: original line profile, black: smoothed line profile). Statement of Need Scattered Light Imaging",
+        "file": "slix.pdf"
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 4576.908166999601,
+    "cost": null,
+    "question": "Why can coarse angular sampling distort a peak position, and how is it corrected in Figure 1?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1
+      },
+      {
+        "file": "slix.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "latency_ms": 665.7141249997949,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 650.0642920000246,
+    "cost": null,
+    "question": "What is the measured speedup of emcee on an RTX 4090?",
+    "expected": []
+  },
+  {
+    "latency_ms": 3484.1044169997986,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3471.95391599962,
+    "cost": null,
+    "question": "Какой формат DICOM поддерживает экспорт SLIX?",
+    "expected": []
+  },
+  {
+    "latency_ms": 8928.005916000075,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 8914.055542000824,
+    "cost": null,
+    "question": "Which macOS release ended official support for triangle.py?",
+    "expected": []
+  },
+  {
+    "latency_ms": 1477.7019160001146,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 1457.8509999992093,
+    "cost": null,
+    "question": "Какая точность hopit получена на наборе ImageNet?",
+    "expected": []
+  },
+  {
+    "latency_ms": 3894.342708000295,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3879.220333000376,
+    "cost": null,
+    "question": "Какая библиотека самая быстрая?",
+    "expected": []
+  },
+  {
+    "latency_ms": 617.5502500000221,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 598.4810410000136,
+    "cost": null,
+    "question": "What is the optimal parameter value for the model?",
+    "expected": []
+  },
+  {
+    "latency_ms": 958.5311669998191,
+    "answer": "R [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "a47b37fb-6527-4a04-ac5d-31586da25a74",
+        "document_title": "hopit: An R Package for Analysis of Reporting Behavior Using Generalized Ordered Probit Models",
+        "page": 1,
+        "chunk_id": "b9618f9d-cc6f-42b3-946c-aaceef878acd",
+        "quote": "hopit is an open source software library written in the R (R-Core-Team, 2018) and C++ (Bates & Eddelbuettel, 2013; Eddelbuettel & François, 2011) programming languages.",
+        "file": "hopit.pdf"
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 939.8703750002824,
+    "cost": null,
+    "question": "Какие языки программирования использованы для реализации hopit?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 2625.7091249999576,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2604.917542000294,
+    "cost": null,
+    "question": "What do respondents map onto the discrete survey scale when they rate their own health?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 11225.717000000259,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 11200.60150000063,
+    "cost": null,
+    "question": "Какие особенности респондента, помимо культурных различий, могут влиять на выбор порогов между категориями шкалы?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "latency_ms": 483.5724169997775,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 452.1107499995196,
+    "cost": null,
+    "question": "How do grip strength and education play different roles in the two sets of predictors for self-rated health?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1
+      },
+      {
+        "file": "hopit.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "latency_ms": 2500.619624999672,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2481.947208000747,
+    "cost": null,
+    "question": "How is a health coefficient converted into a disability weight and whose experience do these weights represent?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 2
+      },
+      {
+        "file": "hopit.pdf",
+        "page": 3
+      }
+    ]
+  }
+]
