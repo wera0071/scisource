@@ -1,0 +1,881 @@
+[
+  {
+    "id": 1,
+    "document": "infrared",
+    "question": "Where does the triplet carry its diffractive structure when thermal compensation is unnecessary?",
+    "expected": "Flat surface of the front refractive lens",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Показано, что в слу- чае, когда термокомпенсация не требуется, высокие оптические характеристики могут быть достигнуты у простого триплета, у которого плоская поверхность фронтальной рефракци- онной линзы несет дифракционную микроструктуру."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Flat surface of the front refractive lens",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 2,
+    "document": "infrared",
+    "question": "Из каких компонентов собран пассивно атермализованный объектив и где находится микроструктура?",
+    "expected": "Двухлинзовые силовой и коррекционный компоненты, структура на плоской поверхности линзы последнего",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "В случае же пассивной атермализации оптическая схема объектива усложняется и состоит из рефракционных двухлинзовых силово- го и коррекционного компонентов, в последнем из которых плоская поверхность одной из линз несет дифракционную микроструктуру."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Двухлинзовые силовой и коррекционный компоненты, структура на плоской поверхности линзы последнего",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 3,
+    "document": "infrared",
+    "question": "До какого предела удалось снизить продольный хроматизм обоих ИК-объективов?",
+    "expected": "Практически до дифракционного предела",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Благодаря высокоэффективным дифракционным микроструктурам продольный хроматизм у обоих объективов снижен практически до ди- фракционного предела, и в совокупности с низким уровнем остаточных монохроматических аберраций при высокой светосиле обеспечивается предельная для используемых в качестве матричных приёмников неохлаждаемых микроболометров разрешающая способность."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Практически до дифракционного предела",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 4,
+    "document": "infrared",
+    "question": "What two properties must the multilayer structure retain over the operating temperature interval?",
+    "expected": "Mechanical strength and high diffraction efficiency",
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "В этом случае необходимо обеспечить сохранение у многослойной микроструктуры механи- ческой прочности при высокой ДЭ в широком интер- вале рабочих температур."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Mechanical strength and high diffraction efficiency",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 5,
+    "document": "infrared",
+    "question": "Какие свойства материалов слоёв должны различаться, а какие должны почти совпадать?",
+    "expected": "Показатели преломления и дисперсия различны, ТКЛР почти равны",
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Из чего следует, что мате- риалы слоев, прозрачные в ИК-диапазоне и суще- ственно различающиеся как показателями преломле- ния, так и дисперсионными свойствами, должны иметь почти равные температурные коэффициенты линейного расширения (ТКЛР)."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Показатели преломления и дисперсия различны, ТКЛР почти равны",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 6,
+    "document": "infrared",
+    "question": "Какую компоновку рельефов авторы считают наиболее приемлемой для ДОЭ?",
+    "expected": "Два внутренних пилообразных рельефа в двухслойной структуре",
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Следовательно, наиболее приемлемым сегодня вари- антом компоновки микроструктуры ДОЭ является двухслойная микроструктура с двумя внутренними пилообразными рельефами, представленная на рис. 1."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Два внутренних пилообразных рельефа в двухслойной структуре",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 7,
+    "document": "infrared",
+    "question": "How do the dispersion coefficients of the substrates carrying the reliefs compare?",
+    "expected": "They differ significantly",
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Ее рельефы выполняются в плоских поверхностях материальных подложек со значительно отличающи- мися коэффициентами дисперсии [3, 6]."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт They differ significantly",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 8,
+    "document": "infrared",
+    "question": "Сколько коэффициентов асферизации допускает приведённое описание профиля и при каких степенях координаты?",
+    "expected": "До 40, при чётных и нечётных степенях",
+    "evidence": [
+      {
+        "page": 5,
+        "quote": "Профиль задаётся уравнением, включающим кривиз- ну поверхности, коническую постоянную и до 40 ко- эффициентов асферизации при чётных и нечётных степенях радиальной координаты (см., например, программу DIFFSYS® для станков с ЧПУ [16])."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт До 40, при чётных и нечётных степенях",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 9,
+    "document": "infrared",
+    "question": "Назовите модель неохлаждаемого микроболометра, формат и шаг его матрицы.",
+    "expected": "АСТРОН-64017-2, 640×512, 17 мкм",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "Матричным приёмником излучения каждого из объективов является неохлаждаемый мик- роболометр марки АСТРОН-64017-2 с форматом 640 ×512 и шагом матрицы 17 мкм."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт АСТРОН-64017-2, 640×512, 17 мкм",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 10,
+    "document": "infrared",
+    "question": "Из какого материала выполнена фронтальная рефракционная линза простого триплета?",
+    "expected": "Халькогенидное стекло",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "Показано, что в случае, когда термокомпенсация не требуется, высокие оптические характеристики могут быть достигнуты у простого триплета, у кото- рого плоская поверхность фронтальной рефракцион- ной линзы, выполненной из халькогенидного стекла, несет дифракционную микроструктуру."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Халькогенидное стекло",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 11,
+    "document": "infrared",
+    "question": "Which two wavelength bands were apochromatically corrected in the simple triplet?",
+    "expected": "3.5–5 and 8–11.9 micrometres",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "Благодаря ДОЭ у этого объектива достигнута апохроматизация в двойном ИК-диапазоне (3,5 – 5 и 8 – 11,9 мкм) и внесен определенный вклад в достижение высокого разрешения практически при единичном относитель- ном отверстии."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт 3.5–5 and 8–11.9 micrometres",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 12,
+    "document": "infrared",
+    "question": "Каковы фокусное расстояние и продольный габарит первого ИК-объектива?",
+    "expected": "40 и 72,13 мм соответственно",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "Фокусное расстояние объектива f ' = 40 мм, а продольный габарит L = 72,13 мм."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт 40 и 72,13 мм соответственно",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 13,
+    "document": "infrared",
+    "question": "Какой минимальный контраст у триплета на частоте Найквиста микроболометра и какова эта частота?",
+    "expected": "0,5 при 30 обратных миллиметрах",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "Максимальный хроматизм положения благодаря апохроматической коррекции меньше дифракционно- го предела, и при угловом поле зрения 2ω ≤ 19,57° объектив формирует изображение на частоте Найкви- ста микроболометра (NN = 30 мм –1) с контрастом T ≥ 0,5 во всем рабочем спектральном диапазоне."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт 0,5 при 30 обратных миллиметрах",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 14,
+    "document": "infrared",
+    "question": "What length penalty accompanied the higher relative aperture of the athermal design?",
+    "expected": "Its axial length reached approximately 117 mm",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "Усложнение оптической схемы, сопровождающе- еся увеличением продольного габарита (L  117 мм), позволяет, кроме атермализации, резко увеличить от- носительное отверстие и при этом не только сохра- нить, но и несколько поднять разрешающую способ- ность объектива."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Its axial length reached approximately 117 mm",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 15,
+    "document": "infrared",
+    "question": "Каковы фокусное расстояние и относительное отверстие пассивно атермализованной схемы?",
+    "expected": "40,16 мм и 1,64",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "Действительно, при фокусном рас- стоянии f ' = 40,16 мм, относительном отверстии D/f ' = 1,64 он формирует изображение на частоте Найквиста микроболометра (NN = 30 мм –1) с контра- стом T ≥ 0,53 в пределах углового поля зрения 2ω ≤ 19,5° и в интервале рабочих температур от – 40°C до +60°C."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт 40,16 мм и 1,64",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 16,
+    "document": "infrared",
+    "question": "How much does one ASTRON detector cost in euros under the authors' supply contract?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Цена закупки в евро в статьях не приводится.",
+    "absence_probe": [
+      "euros"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 17,
+    "document": "infrared",
+    "question": "Каков ресурс ИК-объектива в циклах криогенного охлаждения?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Ресурс в криоциклах в статьях не приводится.",
+    "absence_probe": [
+      "криоцикл"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 18,
+    "document": "infrared",
+    "question": "What was the serial number of the bolometer used in the humidity chamber?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Серийный номер и испытание во влажностной камере в статьях не приводится.",
+    "absence_probe": [
+      "humidity chamber"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 19,
+    "document": "infrared",
+    "question": "Какой компанией застрахована перевозка германиевых линз?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Страховщик перевозки в статьях не приводится.",
+    "absence_probe": [
+      "страховщик"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 20,
+    "document": "infrared",
+    "question": "What gamma radiation dose did the athermal lens survive?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Доза гамма-облучения в статьях не приводится.",
+    "absence_probe": [
+      "gamma radiation"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 21,
+    "document": "diffraction",
+    "question": "Как при компьютерном моделировании Харитонов и Фурсов предлагают оценивать качество оптики?",
+    "expected": "Сопоставлять входное и выходное изображения по критериям обработки изображений",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Центральная идея технологии состоит в том, чтобы оценивать качество оптики путём сопоставления входного и выходного изображений по критериям, принятым в обработке изображений."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Сопоставлять входное и выходное изображения по критериям обработки изображений",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 22,
+    "document": "diffraction",
+    "question": "What kind of inputs and outputs does the diffractive lens simulation compare, and at what relative resolution?",
+    "expected": "Hyperspectral images with identical resolution",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Для этого на вход подаются, а на выходе формируются гиперспектральные изображения одинакового разрешения."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Hyperspectral images with identical resolution",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 23,
+    "document": "diffraction",
+    "question": "Как из гиперспектральных данных получают представление для расчёта PSNR?",
+    "expected": "Собирают RGB через стандартные функции соответствия",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Для сравнения входного и выходного изображений по показателю PSNR осуществляется «сборка» обычных трёхкомпонентных RGB-изображений с использованием стандартных функций со- ответствия во всем оптическом диапазоне."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Собирают RGB через стандартные функции соответствия",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 24,
+    "document": "diffraction",
+    "question": "От каких трёх основных параметров исследуется зависимость PSNR?",
+    "expected": "Фокусное расстояние, линейная апертура, число дифракционных порядков",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Приводятся результаты исследования зависимости показателя PSNR от основных параметров оптической системы: фокусное расстояние, линей- ная апертура и количество учитываемых дифракционных порядков."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Фокусное расстояние, линейная апертура, число дифракционных порядков",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 25,
+    "document": "diffraction",
+    "question": "How is the scene plane oriented with respect to the main optical axis?",
+    "expected": "Perpendicular",
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Входным является изображение некоторой сцены, плоскость которого перпендикулярна главной оптической оси оптической системы."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Perpendicular",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 26,
+    "document": "diffraction",
+    "question": "Какой тип линзы формирует выходное изображение модели?",
+    "expected": "Гармоническая дифракционная линза",
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Для формирования выходного изображения используется гармоническая дифракционная линза."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Гармоническая дифракционная линза",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 27,
+    "document": "diffraction",
+    "question": "Где должна проходить главная ось относительно изображений и как соотносятся их размеры?",
+    "expected": "Через центры, размеры совпадают",
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Для того, чтобы это было возмож- ным, дополнительно потребуем, чтобы размеры входного и выходного изображений совпадали, а главная оптическая ось проходила через центры этих изображений."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Через центры, размеры совпадают",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 28,
+    "document": "diffraction",
+    "question": "Which scene and image properties stay unchanged throughout the lens experiments?",
+    "expected": "Input scene content and input/output dimensions",
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Кроме того, будем полагать, что разме- ры входного и выходного изображений, а также сю- жет входного изображения не изменяются в ходе всех экспериментов."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Input scene content and input/output dimensions",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 29,
+    "document": "diffraction",
+    "question": "К какому году относятся стандартные кривые чувствительности для визуального сравнения?",
+    "expected": "1931",
+    "evidence": [
+      {
+        "page": 5,
+        "quote": "Для наглядности сравнительной количественной и визуальной оценки используются RGB- представления входного и выходного гиперспек- тральных изображений, полученные с использовани- ем стандартных (1931 г.) кривых чувствительности."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт 1931",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 30,
+    "document": "diffraction",
+    "question": "Почему выбран именно такой размер входной картинки и чему он равен?",
+    "expected": "200×200, увеличение быстро повышает вычислительную сложность",
+    "evidence": [
+      {
+        "page": 5,
+        "quote": "Исходное (а) и выходное (б) RGB-изображения при отсутствии аберраций Пространственные размеры входного изображе- ния во всех экспериментах задавались 200×200."
+      },
+      {
+        "page": 5,
+        "quote": "Этот выбор продиктован тем, что при увеличении разме- ров изображения вычислительная сложность быстро растёт и получить результат за приемлемое время становится проблематичным."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт 200×200, увеличение быстро повышает вычислительную сложность",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 31,
+    "document": "diffraction",
+    "question": "What aberration was excluded in the focal-length sweep and how?",
+    "expected": "Chromatic aberration, by setting c to one in all spectral bands",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "В этом эксперименте мы исключили влияние хроматической аберрации."
+      },
+      {
+        "page": 6,
+        "quote": "Для этого на всех спектральных диапазонах мы задавали c (k) = 1."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Chromatic aberration, by setting c to one in all spectral bands",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 32,
+    "document": "diffraction",
+    "question": "Какие линейная апертура и шаг сетки заданы в первом опыте с линзой?",
+    "expected": "4 мм (4 пиксела), шаг 0,2",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "Из соображений практического ха- рактера в этом эксперименте мы задавали линейную апертуру линзы 4 мм (4 пиксела), шаг сетки отсчётов на линзе – 0,2."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт 4 мм (4 пиксела), шаг 0,2",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 33,
+    "document": "diffraction",
+    "question": "What range and increment did the authors use for the focal length sweep?",
+    "expected": "50 to 500 by 50",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "Фокусное расстояние варьировалось в пределах от 50 до 500 с шагом 50."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт 50 to 500 by 50",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 34,
+    "document": "diffraction",
+    "question": "Как при фиксированном размере изображения менялись расстояние до него и угловая апертура?",
+    "expected": "Расстояние росло с шагом 100, угловая апертура уменьшалась",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "Поскольку размеры входного изображения были также фиксированы, расстояние до него изменялось (увеличивалось) с шагом 100, при этом угловая апертура соответственно уменьшалась."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Расстояние росло с шагом 100, угловая апертура уменьшалась",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 35,
+    "document": "diffraction",
+    "question": "Как изменялось качество при увеличении фокусного расстояния и уменьшении угловой апертуры?",
+    "expected": "Возрастало",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "Зависимость показателя PSNR входного и выходного изображений от фокусного расстояния Как и следовало ожидать, качество выходного изображения возрастает с увеличением фокусного расстояния и уменьшением угловой апертуры."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Возрастало",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 36,
+    "document": "diffraction",
+    "question": "Какую точность дала замена PSNR на LPIPS в сравнении линз?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Эксперимент с LPIPS в статьях не приводится.",
+    "absence_probe": [
+      "LPIPS"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 37,
+    "document": "diffraction",
+    "question": "What was the energy per rendered pixel measured on an RTX 5090?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Энергия рендеринга на RTX 5090 в статьях не приводится.",
+    "absence_probe": [
+      "5090"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 38,
+    "document": "diffraction",
+    "question": "Каков выигрыш модели после экспорта симулятора в WebAssembly?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Измерение производительности WebAssembly в статьях не приводится.",
+    "absence_probe": [
+      "WebAssembly"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 39,
+    "document": "diffraction",
+    "question": "Which Blender version generated the synthetic scenes for the PSNR sweep?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Версия Blender в статьях не приводится.",
+    "absence_probe": [
+      "Blender"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 40,
+    "document": "diffraction",
+    "question": "Как меняется SSIM после обучения дифракционной линзы с AdamW?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Результат обучения AdamW в статьях не приводится.",
+    "absence_probe": [
+      "AdamW"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 41,
+    "document": "random-search",
+    "question": "Какие два семейства моделей фигурировали в предыдущем исследовании, выбранном для сравнения?",
+    "expected": "Нейросети и сети глубокого доверия",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Empirical evidence comes from a compar- ison with a large previous study that used grid search and manual search to conﬁgure neural net- works and deep belief networks."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Нейросети и сети глубокого доверия",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 42,
+    "document": "random-search",
+    "question": "In how many dimensions were DBNs tuned, and on how many datasets did random search tie the earlier procedure?",
+    "expected": "32 dimensions, four of seven datasets",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Compared with deep belief networks conﬁgured by a thoughtful combination of manual search and grid search, purely random search over the same 32-dimensional conﬁguration space found statistically equal performance on four of seven data sets, and superior performance on one of seven."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт 32 dimensions, four of seven datasets",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 43,
+    "document": "random-search",
+    "question": "Что показал анализ гауссовским процессом о значимых гиперпараметрах на разных наборах?",
+    "expected": "Важны немногие и их состав зависит от набора",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "A Gaussian process analysis of the function from hyper-parameters to validation set performance reveals that for most data sets only a few of the hyper-parameters really matter, but that different hyper-parameters are important on different data sets."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Важны немногие и их состав зависит от набора",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 44,
+    "document": "random-search",
+    "question": "In the nine-trial illustration, how many distinct relevant coordinates are tested by each design?",
+    "expected": "Three grid versus nine random",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "With grid search, nine trials only test g(x) in three distinct places."
+      },
+      {
+        "page": 4,
+        "quote": "With random search, all nine trials explore distinct values of g."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Three grid versus nine random",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 45,
+    "document": "random-search",
+    "question": "How does the number of wasted grid trials scale with irrelevant search dimensions?",
+    "expected": "Exponentially",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "A grid with sufﬁcient granularity to optimizing hyper-parameters for all data sets must consequently be inefﬁcient for each individual data set because of the curse of dimensionality: the number of wasted grid search trials is exponential in the number of search dimensions that turn out to be irrelevant for a particular data set."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Exponentially",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 46,
+    "document": "random-search",
+    "question": "Каковы размеры изображений и разбиение MNIST basic на обучение, валидацию и тест?",
+    "expected": "28×28, 10000/2000/50000",
+    "evidence": [
+      {
+        "page": 8,
+        "quote": "This data set has 28x28 pixel grey-scale images of digits, each belonging to one of ten classes."
+      },
+      {
+        "page": 8,
+        "quote": "We shufﬂed the original splits randomly, and used 10 000 training examples, 2000 validation examples, and 50 000 testing examples."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт 28×28, 10000/2000/50000",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 47,
+    "document": "random-search",
+    "question": "How was a handwritten digit combined with a natural background patch?",
+    "expected": "Maximum of the original digit image and a 28×28 natural patch",
+    "evidence": [
+      {
+        "page": 8,
+        "quote": "The mnist background images data set is a variation on mnist basic in which the white fore- ground digit has been composited on top of a 28x28 natural image patch."
+      },
+      {
+        "page": 8,
+        "quote": "Technically this was done by taking the maximum of the original MNIST image and the patch."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Maximum of the original digit image and a 28×28 natural patch",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 48,
+    "document": "random-search",
+    "question": "Какие естественные фоны отбрасывали при формировании варианта MNIST?",
+    "expected": "С очень низкой дисперсией пикселей",
+    "evidence": [
+      {
+        "page": 8,
+        "quote": "Natural image patches with very low pixel variance were rejected."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт С очень низкой дисперсией пикселей",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 49,
+    "document": "random-search",
+    "question": "Over what angular range were MNIST digits randomly rotated?",
+    "expected": "0 to 2π radians",
+    "evidence": [
+      {
+        "page": 8,
+        "quote": "The mnist rotated data set is a variation on mnist basic in which the images have been rotated by an amount chosen randomly between 0 and 2π radians."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт 0 to 2π radians",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 50,
+    "document": "random-search",
+    "question": "Как определяется метка в задаче convex?",
+    "expected": "По выпуклости множества белых пикселей",
+    "evidence": [
+      {
+        "page": 9,
+        "quote": "In convex, the task is to identify whether the set of white pixels is convex (images 1 and 4) or not convex (images 2 and 3)."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт По выпуклости множества белых пикселей",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 51,
+    "document": "random-search",
+    "question": "What rectangle shapes were rejected after sampling height and width?",
+    "expected": "Those with side lengths differing by less than three pixels",
+    "evidence": [
+      {
+        "page": 9,
+        "quote": "The height and width of the rectangles were sampled uniformly, but when their difference was smaller than 3 pixels the samples were rejected."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Those with side lengths differing by less than three pixels",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 52,
+    "document": "random-search",
+    "question": "Как выбирали положение прямоугольника и какое ограничение накладывали?",
+    "expected": "Равномерно по левому верхнему углу, целиком внутри изображения",
+    "evidence": [
+      {
+        "page": 9,
+        "quote": "The top left corner of the rectangles was also sampled uniformly, with the constraint that the whole rectangle ﬁts in the image."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Равномерно по левому верхнему углу, целиком внутри изображения",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 53,
+    "document": "random-search",
+    "question": "To what volume were the simulated target hyperrectangles rescaled?",
+    "expected": "One percent",
+    "evidence": [
+      {
+        "page": 16,
+        "quote": "The shape of the target rectangle in variants (2) and (4) was determined by sampling side lengths uniformly from the unit interval, and then scaling the rectangle to have a volume of 1%."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт One percent",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 54,
+    "document": "random-search",
+    "question": "How many random problems were generated in the simulation and what was the largest trial budget?",
+    "expected": "100 problems, 512 trials",
+    "evidence": [
+      {
+        "page": 16,
+        "quote": "The simulation experiment began with the generation of 100 random search problems."
+      },
+      {
+        "page": 16,
+        "quote": "Then for each experiment design method (random, Sobol, latin hypercube, grid) we created experiments of 1, 2, 3, and so on up to 512 trials.5 The Sobol, Niederreiter, and Halton sequences yielded similar results, so we used the Sobol sequence to represent the performance of these low-discepancy set construction methods."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт 100 problems, 512 trials",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 55,
+    "document": "random-search",
+    "question": "Чем измеряли качество дизайна эксперимента при заданном числе испытаний?",
+    "expected": "Долей найденных из ста целей",
+    "evidence": [
+      {
+        "page": 16,
+        "quote": "The score of an experiment design method for each experiment size was the fraction of the 100 targets that it found."
+      }
+    ],
+    "rationale": "Сопоставление формулировки вопроса и приведённого места даёт Долей найденных из ста целей",
+    "absence_probe": null,
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 56,
+    "document": "random-search",
+    "question": "What was the reported carbon footprint in kilograms of CO2 for the Sobol trials?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Углеродный след в кг CO2 в статьях не приводится.",
+    "absence_probe": [
+      "carbon footprint"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 57,
+    "document": "random-search",
+    "question": "Какой F1 показал поиск на Fashion-MNIST?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Результат Fashion-MNIST в статьях не приводится.",
+    "absence_probe": [
+      "Fashion-MNIST"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 58,
+    "document": "random-search",
+    "question": "Which Optuna sampler won the reported ablation?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Сравнение с Optuna в статьях не приводится.",
+    "absence_probe": [
+      "Optuna"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 59,
+    "document": "random-search",
+    "question": "Какая версия CUDA использовалась для обучения на H100?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Версия CUDA для H100 в статьях не приводится.",
+    "absence_probe": [
+      "H100"
+    ],
+    "review": "agent-reviewed"
+  },
+  {
+    "id": 60,
+    "document": "random-search",
+    "question": "How much did the authors pay on AWS Spot for the convex runs?",
+    "expected": null,
+    "evidence": [],
+    "rationale": "Проверен текст корпуса. Стоимость AWS Spot в статьях не приводится.",
+    "absence_probe": [
+      "AWS Spot"
+    ],
+    "review": "agent-reviewed"
+  }
+]

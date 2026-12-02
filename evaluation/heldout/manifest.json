@@ -1,0 +1,20 @@
+{
+  "infrared": {
+    "url": "https://computeroptics.ru/KO/PDF/KO48-2/480207.pdf",
+    "bytes": 965292,
+    "pages": 8,
+    "sha256": "0df76b037cc1ebab7ffba3eff866f335ff1e1181ed739148fd6aa1ba01c00d6e"
+  },
+  "diffraction": {
+    "url": "https://computeroptics.ru/KO/PDF/KO47-5/470506.pdf",
+    "bytes": 1222153,
+    "pages": 10,
+    "sha256": "6ef0b379f4f0ad3c4c8f5f0792f1848990667962336d67a718f6309ce712aec2"
+  },
+  "random-search": {
+    "url": "https://www.jmlr.org/papers/volume13/bergstra12a/bergstra12a.pdf",
+    "bytes": 728274,
+    "pages": 25,
+    "sha256": "01e88a175a36afa399e05dc97dce9c5de980130445269cc0e5100d0471887029"
+  }
+}
