@@ -1,0 +1,433 @@
+[
+  {
+    "latency_ms": 2904.9930410001252,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2890.9495410007366,
+    "cost": null,
+    "question": "Which plotting library does corner use?",
+    "expected": [
+      {
+        "file": "corner.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 2302.6954169999954,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2287.42529200008,
+    "cost": null,
+    "question": "Какие проекции выборки позволяют увидеть ковариации?",
+    "expected": [
+      {
+        "file": "corner.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 2435.965665999902,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2418.7580830002844,
+    "cost": null,
+    "question": "Для каких симуляций исходно выбрали настройки corner?",
+    "expected": [
+      {
+        "file": "corner.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3587.4856250002267,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3568.544667000424,
+    "cost": null,
+    "question": "What class of Monte Carlo samplers does emcee implement?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 2999.3458330000067,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2984.314374999485,
+    "cost": null,
+    "question": "Почему интерфейс emcee удобен для реалистичных физических моделей?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 5102.265208000063,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 5087.600458999987,
+    "cost": null,
+    "question": "When was emcee first released?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 4145.878541000457,
+    "answer": "Originally, emcee implemented the affine-invariant “stretch move” proposed by Goodman & Weare (2010), but there are other ensemble proposals that can get better performance for certain applications. emcee now includes implementations of several other ensemble moves and an interface for defining custom proposals. [1]\n• The “differential evolution” and “differential evolution snooker update” moves (ter Braak, 2006; ter Braak & Vrugt, 2008), and • A “kernel density proposal” based on the implementation in the kombine library (Farr & Farr, 2015). emcee has been widely used and the original paper has been highly cited, but there have been many contributions from members of the community. [2]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 1,
+        "chunk_id": "c89eb573-e3f4-420c-a4cb-6a0310436459",
+        "quote": "Originally, emcee implemented the affine-invariant “stretch move” proposed by Goodman & Weare (2010), but there are other ensemble proposals that can get better performance for certain applications. emcee now includes implementations of several other ensemble moves and an interface for defining custom proposals.",
+        "file": "emcee.pdf",
+        "matches_hit": true
+      },
+      {
+        "label": "[2]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 2,
+        "chunk_id": "1eada45b-8ff9-403f-a435-8a46792c5f1b",
+        "quote": "• The “differential evolution” and “differential evolution snooker update” moves (ter Braak, 2006; ter Braak & Vrugt, 2008), and • A “kernel density proposal” based on the implementation in the kombine library (Farr & Farr, 2015). emcee has been widely used and the original paper has been highly cited, but there have been many contributions from members of the community.",
+        "file": "emcee.pdf",
+        "matches_hit": true
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 4125.684540999828,
+    "cost": null,
+    "question": "Which ensemble moves are listed across the emcee v3 feature description?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1,
+        "alternative_pages": []
+      },
+      {
+        "file": "emcee.pdf",
+        "page": 2,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3226.311791999251,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3206.521082999643,
+    "cost": null,
+    "question": "What illumination geometry produces an SLI profile?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1,
+        "alternative_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "latency_ms": 2839.7805419999713,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2821.6014160007035,
+    "cost": null,
+    "question": "Какого пространственного разрешения достигает Scattered Light Imaging?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3539.974374999474,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3517.249792000257,
+    "cost": null,
+    "question": "Up to how many crossing fiber bundles can SLIX resolve directions for in the described maps?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3237.0895829999426,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3208.4232910001447,
+    "cost": null,
+    "question": "Why can coarse angular sampling distort a peak position, and how is it corrected in Figure 1?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 5506.525791000058,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 5490.247583999917,
+    "cost": null,
+    "question": "What is the measured speedup of emcee on an RTX 4090?",
+    "expected": []
+  },
+  {
+    "latency_ms": 2750.9377500000483,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2735.5569999999716,
+    "cost": null,
+    "question": "Какой формат DICOM поддерживает экспорт SLIX?",
+    "expected": []
+  },
+  {
+    "latency_ms": 3214.196624999204,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3196.1292919995685,
+    "cost": null,
+    "question": "Which macOS release ended official support for triangle.py?",
+    "expected": []
+  },
+  {
+    "latency_ms": 3297.140874999968,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3278.7496249993637,
+    "cost": null,
+    "question": "Какая точность hopit получена на наборе ImageNet?",
+    "expected": []
+  },
+  {
+    "latency_ms": 5518.157292000069,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 5506.041874999937,
+    "cost": null,
+    "question": "Какая библиотека самая быстрая?",
+    "expected": []
+  },
+  {
+    "latency_ms": 3553.336374999162,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3539.439625000341,
+    "cost": null,
+    "question": "What is the optimal parameter value for the model?",
+    "expected": []
+  },
+  {
+    "latency_ms": 6857.917166999869,
+    "answer": "Summary hopit is an open source software library written in the R (R-Core-Team, 2018) and C++ (Bates & Eddelbuettel, 2013; Eddelbuettel & François, 2011) programming languages. [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "10d9d1ac-90c1-4d3e-afd1-b36db23231cb",
+        "document_title": "hopit: An R Package for Analysis of Reporting Behavior Using Generalized Ordered Probit Models",
+        "page": 1,
+        "chunk_id": "d39d6dd2-0928-49aa-a1fd-3a92e03842eb",
+        "quote": "Summary hopit is an open source software library written in the R (R-Core-Team, 2018) and C++ (Bates & Eddelbuettel, 2013; Eddelbuettel & François, 2011) programming languages.",
+        "file": "hopit.pdf",
+        "matches_hit": true
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 6840.94662500047,
+    "cost": null,
+    "question": "Какие языки программирования использованы для реализации hopit?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3815.578916999584,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3797.873666000669,
+    "cost": null,
+    "question": "What do respondents map onto the discrete survey scale when they rate their own health?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 2825.2151670003514,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2804.3358749991967,
+    "cost": null,
+    "question": "Какие особенности респондента, помимо культурных различий, могут влиять на выбор порогов между категориями шкалы?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3390.7545000001846,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3366.1145419991954,
+    "cost": null,
+    "question": "How do grip strength and education play different roles in the two sets of predictors for self-rated health?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1,
+        "alternative_pages": []
+      },
+      {
+        "file": "hopit.pdf",
+        "page": 2,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 4646.478250000655,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 4628.3036669992725,
+    "cost": null,
+    "question": "How is a health coefficient converted into a disability weight and whose experience do these weights represent?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 2,
+        "alternative_pages": []
+      },
+      {
+        "file": "hopit.pdf",
+        "page": 3,
+        "alternative_pages": []
+      }
+    ]
+  }
+]

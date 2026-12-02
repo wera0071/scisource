@@ -114,7 +114,10 @@ def test_extractive_adapter_never_renders_model_prose(monkeypatch):
     def complete(url, *, json, **_):
         assert json["messages"][0]["role"] == "system"
         selection = '"id": 1' in json["messages"][1]["content"]
-        content = '{"ids":[1]}' if selection else '{"supported":true}'
+        if not selection:
+            assert '"title": "title"' in json["messages"][1]["content"]
+            assert '"quotation": "' + PASSAGE + '"' in json["messages"][1]["content"]
+        content = '{"ids":[1]}' if selection else '{"answer":"accreting black holes"}'
         return httpx.Response(200, request=httpx.Request("POST", url),
                               json={"choices": [{"message": {"content": content}}]})
 
@@ -143,13 +146,26 @@ def test_synthesis_adapter(monkeypatch):
     assert ChatProvider().complete("question", []).content == content
 
 
-def test_extractive_review_rejects_irrelevant_real_quote(monkeypatch):
+@pytest.mark.parametrize("response", ['null', '{"answer":null}'])
+def test_extractive_review_rejects_irrelevant_real_quote(monkeypatch, response):
     hit = Hit(chunk_id="chunk", document_id="doc", document_title="title", text=PASSAGE,
               page=2, mode="dense", score=1)
-    replies = iter([Reply('{"ids":[1]}', 0.1), Reply('{"supported":false}', 0.2)])
+    replies = iter([Reply('{"ids":[1]}', 0.1), Reply(response, 0.2)])
     monkeypatch.setenv("LLM_ANSWER_STYLE", "extractive")
     provider = ChatProvider()
     monkeypatch.setattr(provider, "_chat", lambda messages: next(replies))
     reply = provider.complete("What is their temperature?", [hit])
     assert validate_answer(reply.content, [hit]) == (INSUFFICIENT, [])
     assert reply.cost == pytest.approx(0.3)
+
+
+@pytest.mark.parametrize("response", ['{"answer":"made up"}', '{"answer":" "}', 'true', 'oops'])
+def test_extractive_review_requires_verbatim_answer(monkeypatch, response):
+    hit = Hit(chunk_id="chunk", document_id="doc", document_title="title", text=PASSAGE,
+              page=2, mode="dense", score=1)
+    replies = iter([Reply('{"ids":[1]}'), Reply(response)])
+    monkeypatch.setenv("LLM_ANSWER_STYLE", "extractive")
+    provider = ChatProvider()
+    monkeypatch.setattr(provider, "_chat", lambda messages: next(replies))
+    with pytest.raises(ValueError):
+        provider.complete("Where does quasar radiation come from?", [hit])

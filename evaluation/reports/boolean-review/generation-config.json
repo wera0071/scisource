@@ -1,0 +1,10 @@
+{
+  "model": "qwen7b",
+  "style": "extractive",
+  "temperature": 0.0,
+  "max_tokens": 850,
+  "timeout_seconds": 120.0,
+  "retrieval_mode": "hybrid",
+  "limit": 3,
+  "dataset_sha256": "c8f1aa2e6f81e466ecc7de9ac8e8a9d4445c51477feba5c3a825e3e9c3484d55"
+}

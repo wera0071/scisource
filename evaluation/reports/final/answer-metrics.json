@@ -1,0 +1,17 @@
+{
+  "requests": 22,
+  "status_counts": {
+    "answered": 8,
+    "insufficient": 11,
+    "unavailable": 3
+  },
+  "negative_requests": 6,
+  "negative_refused": 4,
+  "negative_answered": 0,
+  "citation_count": 9,
+  "citations_in_retrieved_context": 9,
+  "citations_to_gold_pages": 8,
+  "verbatim_answers": 8,
+  "mean_generation_ms": 3537.6379507725605,
+  "requests_with_reported_cost": 0
+}

@@ -1,0 +1,10920 @@
+{
+  "summary": {
+    "lexical": {
+      "recall@5": 0.9375,
+      "recall@10": 0.9375,
+      "ndcg@10": 0.86067729270547,
+      "mean_ms": 6.119060185247455,
+      "p95_ms": 7.743459000266739
+    },
+    "dense": {
+      "recall@5": 0.8541666666666666,
+      "recall@10": 0.9791666666666666,
+      "ndcg@10": 0.8348669840565855,
+      "mean_ms": 19.541339611182426,
+      "p95_ms": 12.424292001014692
+    },
+    "hybrid": {
+      "recall@5": 0.9375,
+      "recall@10": 1.0,
+      "ndcg@10": 0.8760564151434717,
+      "mean_ms": 15.723931277804056,
+      "p95_ms": 20.152790999418357
+    },
+    "hybrid_rerank": {
+      "recall@5": 0.9791666666666666,
+      "recall@10": 1.0,
+      "ndcg@10": 0.9101628765584436,
+      "mean_ms": 17.130662111176882,
+      "p95_ms": 20.64750000135973
+    }
+  },
+  "observations": [
+    {
+      "question": "Which plotting library does corner use?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 11.034832999939681
+    },
+    {
+      "question": "Какие проекции выборки позволяют увидеть ковариации?",
+      "mode": "lexical",
+      "ranked": [],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 5.060833000243292
+    },
+    {
+      "question": "Для каких симуляций исходно выбрали настройки corner?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 4.716334000477218
+    },
+    {
+      "question": "What earlier name might a citation to corner.py use?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 7.011207999312319
+    },
+    {
+      "question": "Where did the corner.py author archive the source code, and under what DOI?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 6.645207999099512
+    },
+    {
+      "question": "Where can a reader report an issue with corner?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.850708999787457
+    },
+    {
+      "question": "Что показано на Figure 1 статьи corner?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.5
+      },
+      "latency_ms": 6.805958000768442
+    },
+    {
+      "question": "In which research literature does the author describe extensive use of corner?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 7.743459000266739
+    },
+    {
+      "question": "What class of Monte Carlo samplers does emcee implement?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.248167000900139
+    },
+    {
+      "question": "Почему интерфейс emcee удобен для реалистичных физических моделей?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.0452079995011445
+    },
+    {
+      "question": "When was emcee first released?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.764707999333041
+    },
+    {
+      "question": "Which progress indicator did emcee v3 add?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 4.935749999276595
+    },
+    {
+      "question": "Какой backend emcee сериализует цепочку на диск?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.18641700000444
+    },
+    {
+      "question": "Where are emcee sampling results stored by default?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.892916000448167
+    },
+    {
+      "question": "What other sampler with a similar black-box interface is named by the emcee authors?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.837292001160677
+    },
+    {
+      "question": "Which ensemble moves are listed across the emcee v3 feature description?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.885125001441338
+    },
+    {
+      "question": "Какая библиотека послужила основой для kernel density proposal?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 4.950000000462751
+    },
+    {
+      "question": "Where do the emcee authors direct readers for the current contributor list?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 6.286541000008583
+    },
+    {
+      "question": "How much time had passed since the previous major emcee release?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 6.152292000479065
+    },
+    {
+      "question": "What illumination geometry produces an SLI profile?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.4151659987837775
+    },
+    {
+      "question": "Какого пространственного разрешения достигает Scattered Light Imaging?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.454207999719074
+    },
+    {
+      "question": "Up to how many crossing fiber bundles can SLIX resolve directions for in the described maps?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 6.705250001687091
+    },
+    {
+      "question": "How does a user choose the SLIX parameter maps to generate?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 6.053249999240506
+    },
+    {
+      "question": "Что делает SLIX с мелкими зубцами профиля при малом шаге освещения?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.162500001461012
+    },
+    {
+      "question": "Which range of illumination step sizes is described as typical?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.4335000004357425
+    },
+    {
+      "question": "Why can coarse angular sampling distort a peak position, and how is it corrected in Figure 1?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 7.316416998946806
+    },
+    {
+      "question": "What prominence threshold is used to select peaks in Figure 1?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 8.020375000342028
+    },
+    {
+      "question": "Какие пары пиков используют для определения направления волокон в Figure 1?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 6.694334000712843
+    },
+    {
+      "question": "Which mammalian tissues have already been studied with SLIX?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.923999999140506
+    },
+    {
+      "question": "How was average peak prominence normalized in Figure 2d?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.821249998916755
+    },
+    {
+      "question": "Какая цветовая карта использована в панелях a–h Figure 2?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 6.14424999912444
+    },
+    {
+      "question": "What tissue was artificially crossed for the demonstration in Figure 2?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 6.835041000158526
+    },
+    {
+      "question": "How many pixels does each line in the Figure 2i visualization represent?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.5
+      },
+      "latency_ms": 6.54283399853739
+    },
+    {
+      "question": "Which EU grant agreement numbers supported the SLIX work?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.903125000259024
+    },
+    {
+      "question": "What is the measured speedup of emcee on an RTX 4090?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 6.992624999838881
+    },
+    {
+      "question": "Какой формат DICOM поддерживает экспорт SLIX?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 5.839041001308942
+    },
+    {
+      "question": "Which macOS release ended official support for triangle.py?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 5.5726250011503
+    },
+    {
+      "question": "Какая точность hopit получена на наборе ImageNet?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          3
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 5.371082999772625
+    },
+    {
+      "question": "Какая библиотека самая быстрая?",
+      "mode": "lexical",
+      "ranked": [],
+      "quality": null,
+      "latency_ms": 4.3048750012530945
+    },
+    {
+      "question": "What is the optimal parameter value for the model?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 6.401583999831928
+    },
+    {
+      "question": "Какие языки программирования использованы для реализации hopit?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.522749999727239
+    },
+    {
+      "question": "What do respondents map onto the discrete survey scale when they rate their own health?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.5
+      },
+      "latency_ms": 6.701166999846464
+    },
+    {
+      "question": "Какие особенности респондента, помимо культурных различий, могут влиять на выбор порогов между категориями шкалы?",
+      "mode": "lexical",
+      "ranked": [],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 4.786375000549015
+    },
+    {
+      "question": "How do grip strength and education play different roles in the two sets of predictors for self-rated health?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 7.440666000547935
+    },
+    {
+      "question": "Which functions does hopit name for checking a fitted model and comparing fitted models?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 7.098707999830367
+    },
+    {
+      "question": "Куда можно включить взаимодействие между предикторами латентной величины и порогов в hopit?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 6.056583999452414
+    },
+    {
+      "question": "What do zero and one represent on the standardized latent health index?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.896708000364015
+    },
+    {
+      "question": "How is a health coefficient converted into a disability weight and whose experience do these weights represent?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.9197207891481876
+      },
+      "latency_ms": 5.976874999760184
+    },
+    {
+      "question": "Чем процентильная переклассификация Jürges отличается от второго метода, доступного в hopit?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.5
+      },
+      "latency_ms": 5.965917000139598
+    },
+    {
+      "question": "Как задаются среднее и ковариация распределения, из которого hopit получает новые коэффициенты для бутстрэпа?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.5
+      },
+      "latency_ms": 6.0736249997717096
+    },
+    {
+      "question": "Which self-rated categories count as bad health in the confidence-interval example?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 6.0273750004853355
+    },
+    {
+      "question": "В каком направлении искажают оценку распространённости плохого здоровья обе группы старше 80 лет в примере статьи?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.689666999387555
+    },
+    {
+      "question": "Could the healthsurvey example records be used to identify actual participants in SHARE?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 7.470958000340033
+    },
+    {
+      "question": "Which European Commission framework programmes primarily funded SHARE data collection?",
+      "mode": "lexical",
+      "ranked": [
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 5.761583999628783
+    },
+    {
+      "question": "Which plotting library does corner use?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 568.511708999722
+    },
+    {
+      "question": "Какие проекции выборки позволяют увидеть ковариации?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.3562071871080222
+      },
+      "latency_ms": 8.145333998982096
+    },
+    {
+      "question": "Для каких симуляций исходно выбрали настройки corner?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 7.999167000889429
+    },
+    {
+      "question": "What earlier name might a citation to corner.py use?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 8.48374999986845
+    },
+    {
+      "question": "Where did the corner.py author archive the source code, and under what DOI?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 9.84062499992433
+    },
+    {
+      "question": "Where can a reader report an issue with corner?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 6.662707999566919
+    },
+    {
+      "question": "Что показано на Figure 1 статьи corner?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 6.230375000086497
+    },
+    {
+      "question": "In which research literature does the author describe extensive use of corner?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 8.382666999750654
+    },
+    {
+      "question": "What class of Monte Carlo samplers does emcee implement?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 8.122541999910027
+    },
+    {
+      "question": "Почему интерфейс emcee удобен для реалистичных физических моделей?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 8.207708000554703
+    },
+    {
+      "question": "When was emcee first released?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 6.159917000331916
+    },
+    {
+      "question": "Which progress indicator did emcee v3 add?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 6.92245800019009
+    },
+    {
+      "question": "Какой backend emcee сериализует цепочку на диск?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 8.274125000752974
+    },
+    {
+      "question": "Where are emcee sampling results stored by default?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 7.790542000293499
+    },
+    {
+      "question": "What other sampler with a similar black-box interface is named by the emcee authors?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 10.239999999612337
+    },
+    {
+      "question": "Which ensemble moves are listed across the emcee v3 feature description?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.8503449055347546
+      },
+      "latency_ms": 9.22254199940653
+    },
+    {
+      "question": "Какая библиотека послужила основой для kernel density proposal?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "corner.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 9.432333999939146
+    },
+    {
+      "question": "Where do the emcee authors direct readers for the current contributor list?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 9.988792000513058
+    },
+    {
+      "question": "How much time had passed since the previous major emcee release?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 7.7347919996100245
+    },
+    {
+      "question": "What illumination geometry produces an SLI profile?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 8.145291998516768
+    },
+    {
+      "question": "Какого пространственного разрешения достигает Scattered Light Imaging?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 8.350833999429597
+    },
+    {
+      "question": "Up to how many crossing fiber bundles can SLIX resolve directions for in the described maps?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 10.96000000143249
+    },
+    {
+      "question": "How does a user choose the SLIX parameter maps to generate?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 7.963416999700712
+    },
+    {
+      "question": "Что делает SLIX с мелкими зубцами профиля при малом шаге освещения?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 10.434624999106745
+    },
+    {
+      "question": "Which range of illumination step sizes is described as typical?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 8.882707999873674
+    },
+    {
+      "question": "Why can coarse angular sampling distort a peak position, and how is it corrected in Figure 1?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 13.192042000810034
+    },
+    {
+      "question": "What prominence threshold is used to select peaks in Figure 1?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 9.577790999173885
+    },
+    {
+      "question": "Какие пары пиков используют для определения направления волокон в Figure 1?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.3333333333333333
+      },
+      "latency_ms": 9.617708999940078
+    },
+    {
+      "question": "Which mammalian tissues have already been studied with SLIX?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 8.645542000522255
+    },
+    {
+      "question": "How was average peak prominence normalized in Figure 2d?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 10.519790999751422
+    },
+    {
+      "question": "Какая цветовая карта использована в панелях a–h Figure 2?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 10.106749999977183
+    },
+    {
+      "question": "What tissue was artificially crossed for the demonstration in Figure 2?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.3333333333333333
+      },
+      "latency_ms": 9.797000000617118
+    },
+    {
+      "question": "How many pixels does each line in the Figure 2i visualization represent?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.3333333333333333
+      },
+      "latency_ms": 9.701167000457644
+    },
+    {
+      "question": "Which EU grant agreement numbers supported the SLIX work?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 7.9860830010147765
+    },
+    {
+      "question": "What is the measured speedup of emcee on an RTX 4090?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 9.06800000120711
+    },
+    {
+      "question": "Какой формат DICOM поддерживает экспорт SLIX?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 6.5628339998511365
+    },
+    {
+      "question": "Which macOS release ended official support for triangle.py?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 8.373583999855327
+    },
+    {
+      "question": "Какая точность hopit получена на наборе ImageNet?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 8.242292000431917
+    },
+    {
+      "question": "Какая библиотека самая быстрая?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 6.400000000212458
+    },
+    {
+      "question": "What is the optimal parameter value for the model?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 6.573500000740751
+    },
+    {
+      "question": "Какие языки программирования использованы для реализации hopit?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.3562071871080222
+      },
+      "latency_ms": 7.605790999150486
+    },
+    {
+      "question": "What do respondents map onto the discrete survey scale when they rate their own health?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 10.41458300096565
+    },
+    {
+      "question": "Какие особенности респондента, помимо культурных различий, могут влиять на выбор порогов между категориями шкалы?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 12.012250001134817
+    },
+    {
+      "question": "How do grip strength and education play different roles in the two sets of predictors for self-rated health?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6934264036172708
+      },
+      "latency_ms": 11.979541999608045
+    },
+    {
+      "question": "Which functions does hopit name for checking a fitted model and comparing fitted models?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 10.265167000397923
+    },
+    {
+      "question": "Куда можно включить взаимодействие между предикторами латентной величины и порогов в hopit?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 12.27604199993948
+    },
+    {
+      "question": "What do zero and one represent on the standardized latent health index?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 9.39062500037835
+    },
+    {
+      "question": "How is a health coefficient converted into a disability weight and whose experience do these weights represent?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.9197207891481876
+      },
+      "latency_ms": 11.430000000473228
+    },
+    {
+      "question": "Чем процентильная переклассификация Jürges отличается от второго метода, доступного в hopit?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.3562071871080222
+      },
+      "latency_ms": 10.503499999686028
+    },
+    {
+      "question": "Как задаются среднее и ковариация распределения, из которого hopit получает новые коэффициенты для бутстрэпа?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.38685280723454163
+      },
+      "latency_ms": 12.424292001014692
+    },
+    {
+      "question": "Which self-rated categories count as bad health in the confidence-interval example?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 10.363833000155864
+    },
+    {
+      "question": "В каком направлении искажают оценку распространённости плохого здоровья обе группы старше 80 лет в примере статьи?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 11.921874998733983
+    },
+    {
+      "question": "Could the healthsurvey example records be used to identify actual participants in SHARE?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 10.029625000242959
+    },
+    {
+      "question": "Which European Commission framework programmes primarily funded SHARE data collection?",
+      "mode": "dense",
+      "ranked": [
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 9.16216599944164
+    },
+    {
+      "question": "Which plotting library does corner use?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 14.186458000040147
+    },
+    {
+      "question": "Какие проекции выборки позволяют увидеть ковариации?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.3562071871080222
+      },
+      "latency_ms": 12.328124999839929
+    },
+    {
+      "question": "Для каких симуляций исходно выбрали настройки corner?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 12.893208000605227
+    },
+    {
+      "question": "What earlier name might a citation to corner.py use?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.156957999555743
+    },
+    {
+      "question": "Where did the corner.py author archive the source code, and under what DOI?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.70012499926088
+    },
+    {
+      "question": "Where can a reader report an issue with corner?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 12.539499999547843
+    },
+    {
+      "question": "Что показано на Figure 1 статьи corner?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 13.350249999348307
+    },
+    {
+      "question": "In which research literature does the author describe extensive use of corner?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 15.870834000452305
+    },
+    {
+      "question": "What class of Monte Carlo samplers does emcee implement?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 13.728958001593128
+    },
+    {
+      "question": "Почему интерфейс emcee удобен для реалистичных физических моделей?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 13.85212499917543
+    },
+    {
+      "question": "When was emcee first released?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 12.508457999501843
+    },
+    {
+      "question": "Which progress indicator did emcee v3 add?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 12.96320899928105
+    },
+    {
+      "question": "Какой backend emcee сериализует цепочку на диск?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 13.439332999041653
+    },
+    {
+      "question": "Where are emcee sampling results stored by default?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 13.879665999411372
+    },
+    {
+      "question": "What other sampler with a similar black-box interface is named by the emcee authors?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.144625000379165
+    },
+    {
+      "question": "Which ensemble moves are listed across the emcee v3 feature description?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.9197207891481876
+      },
+      "latency_ms": 14.019666999956826
+    },
+    {
+      "question": "Какая библиотека послужила основой для kernel density proposal?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 13.346916999580571
+    },
+    {
+      "question": "Where do the emcee authors direct readers for the current contributor list?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "corner.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.102708001199062
+    },
+    {
+      "question": "How much time had passed since the previous major emcee release?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "corner.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 13.81858300010208
+    },
+    {
+      "question": "What illumination geometry produces an SLI profile?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 14.208791000783094
+    },
+    {
+      "question": "Какого пространственного разрешения достигает Scattered Light Imaging?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 18.014167000728776
+    },
+    {
+      "question": "Up to how many crossing fiber bundles can SLIX resolve directions for in the described maps?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.329457999949227
+    },
+    {
+      "question": "How does a user choose the SLIX parameter maps to generate?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 13.913458000388346
+    },
+    {
+      "question": "Что делает SLIX с мелкими зубцами профиля при малом шаге освещения?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.728999999031657
+    },
+    {
+      "question": "Which range of illumination step sizes is described as typical?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 13.73095800045121
+    },
+    {
+      "question": "Why can coarse angular sampling distort a peak position, and how is it corrected in Figure 1?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.43067655807339306
+      },
+      "latency_ms": 20.152790999418357
+    },
+    {
+      "question": "What prominence threshold is used to select peaks in Figure 1?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "corner.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.796457999793347
+    },
+    {
+      "question": "Какие пары пиков используют для определения направления волокон в Figure 1?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.31546487678572877
+      },
+      "latency_ms": 17.53837499927613
+    },
+    {
+      "question": "Which mammalian tissues have already been studied with SLIX?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 13.217416999395937
+    },
+    {
+      "question": "How was average peak prominence normalized in Figure 2d?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 18.721708000157378
+    },
+    {
+      "question": "Какая цветовая карта использована в панелях a–h Figure 2?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.973500000152853
+    },
+    {
+      "question": "What tissue was artificially crossed for the demonstration in Figure 2?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.3562071871080222
+      },
+      "latency_ms": 18.487542000002577
+    },
+    {
+      "question": "How many pixels does each line in the Figure 2i visualization represent?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.38685280723454163
+      },
+      "latency_ms": 17.464874999859603
+    },
+    {
+      "question": "Which EU grant agreement numbers supported the SLIX work?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.026958001224557
+    },
+    {
+      "question": "What is the measured speedup of emcee on an RTX 4090?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 22.36925000033807
+    },
+    {
+      "question": "Какой формат DICOM поддерживает экспорт SLIX?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 12.438292000297224
+    },
+    {
+      "question": "Which macOS release ended official support for triangle.py?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 14.986375001171837
+    },
+    {
+      "question": "Какая точность hopit получена на наборе ImageNet?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 14.147083000352723
+    },
+    {
+      "question": "Какая библиотека самая быстрая?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 11.595374999160413
+    },
+    {
+      "question": "What is the optimal parameter value for the model?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 14.164375001200824
+    },
+    {
+      "question": "Какие языки программирования использованы для реализации hopit?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 14.40958399871306
+    },
+    {
+      "question": "What do respondents map onto the discrete survey scale when they rate their own health?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 19.495167000059155
+    },
+    {
+      "question": "Какие особенности респондента, помимо культурных различий, могут влиять на выбор порогов между категориями шкалы?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 18.66616700135637
+    },
+    {
+      "question": "How do grip strength and education play different roles in the two sets of predictors for self-rated health?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 20.401750000019092
+    },
+    {
+      "question": "Which functions does hopit name for checking a fitted model and comparing fitted models?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.547457999171456
+    },
+    {
+      "question": "Куда можно включить взаимодействие между предикторами латентной величины и порогов в hopit?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.188584000905394
+    },
+    {
+      "question": "What do zero and one represent on the standardized latent health index?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 14.734583999597817
+    },
+    {
+      "question": "How is a health coefficient converted into a disability weight and whose experience do these weights represent?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.218750001120497
+    },
+    {
+      "question": "Чем процентильная переклассификация Jürges отличается от второго метода, доступного в hopit?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 16.507582999111037
+    },
+    {
+      "question": "Как задаются среднее и ковариация распределения, из которого hopit получает новые коэффициенты для бутстрэпа?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.5
+      },
+      "latency_ms": 17.117541001425707
+    },
+    {
+      "question": "Which self-rated categories count as bad health in the confidence-interval example?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          5
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 16.07995800077333
+    },
+    {
+      "question": "В каком направлении искажают оценку распространённости плохого здоровья обе группы старше 80 лет в примере статьи?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.28779199947894
+    },
+    {
+      "question": "Could the healthsurvey example records be used to identify actual participants in SHARE?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.859165998743265
+    },
+    {
+      "question": "Which European Commission framework programmes primarily funded SHARE data collection?",
+      "mode": "hybrid",
+      "ranked": [
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 14.742291999937152
+    },
+    {
+      "question": "Which plotting library does corner use?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.747417001170106
+    },
+    {
+      "question": "Какие проекции выборки позволяют увидеть ковариации?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.3562071871080222
+      },
+      "latency_ms": 14.607916000386467
+    },
+    {
+      "question": "Для каких симуляций исходно выбрали настройки corner?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 14.802625000811531
+    },
+    {
+      "question": "What earlier name might a citation to corner.py use?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.819791999500012
+    },
+    {
+      "question": "Where did the corner.py author archive the source code, and under what DOI?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 18.660125000678818
+    },
+    {
+      "question": "Where can a reader report an issue with corner?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 14.83541699963098
+    },
+    {
+      "question": "Что показано на Figure 1 статьи corner?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 15.395291999084293
+    },
+    {
+      "question": "In which research literature does the author describe extensive use of corner?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 18.742542000836693
+    },
+    {
+      "question": "What class of Monte Carlo samplers does emcee implement?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 15.994749999663327
+    },
+    {
+      "question": "Почему интерфейс emcee удобен для реалистичных физических моделей?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.359708999516442
+    },
+    {
+      "question": "When was emcee first released?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 14.603457999328384
+    },
+    {
+      "question": "Which progress indicator did emcee v3 add?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 14.922083999408642
+    },
+    {
+      "question": "Какой backend emcee сериализует цепочку на диск?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.53079199968488
+    },
+    {
+      "question": "Where are emcee sampling results stored by default?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.078249998827232
+    },
+    {
+      "question": "What other sampler with a similar black-box interface is named by the emcee authors?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 18.48124999924039
+    },
+    {
+      "question": "Which ensemble moves are listed across the emcee v3 feature description?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.8772153153380493
+      },
+      "latency_ms": 15.65695800127287
+    },
+    {
+      "question": "Какая библиотека послужила основой для kernel density proposal?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 15.725207998912083
+    },
+    {
+      "question": "Where do the emcee authors direct readers for the current contributor list?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 17.598415999600547
+    },
+    {
+      "question": "How much time had passed since the previous major emcee release?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "corner.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 24.42795900060446
+    },
+    {
+      "question": "What illumination geometry produces an SLI profile?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.339833000529325
+    },
+    {
+      "question": "Какого пространственного разрешения достигает Scattered Light Imaging?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.400374999648193
+    },
+    {
+      "question": "Up to how many crossing fiber bundles can SLIX resolve directions for in the described maps?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 19.139165999149554
+    },
+    {
+      "question": "How does a user choose the SLIX parameter maps to generate?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 15.834167001230526
+    },
+    {
+      "question": "Что делает SLIX с мелкими зубцами профиля при малом шаге освещения?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 18.445499999870663
+    },
+    {
+      "question": "Which range of illumination step sizes is described as typical?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.441624999264604
+    },
+    {
+      "question": "Why can coarse angular sampling distort a peak position, and how is it corrected in Figure 1?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 23.7027080002008
+    },
+    {
+      "question": "What prominence threshold is used to select peaks in Figure 1?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 20.341417000963702
+    },
+    {
+      "question": "Какие пары пиков используют для определения направления волокон в Figure 1?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.43067655807339306
+      },
+      "latency_ms": 19.523250000929693
+    },
+    {
+      "question": "Which mammalian tissues have already been studied with SLIX?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 15.863124999668798
+    },
+    {
+      "question": "How was average peak prominence normalized in Figure 2d?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 17.027666999638313
+    },
+    {
+      "question": "Какая цветовая карта использована в панелях a–h Figure 2?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.841124999904423
+    },
+    {
+      "question": "What tissue was artificially crossed for the demonstration in Figure 2?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.624709000301664
+    },
+    {
+      "question": "How many pixels does each line in the Figure 2i visualization represent?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.5
+      },
+      "latency_ms": 17.69041700026719
+    },
+    {
+      "question": "Which EU grant agreement numbers supported the SLIX work?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 15.796416000739555
+    },
+    {
+      "question": "What is the measured speedup of emcee on an RTX 4090?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 19.336709001436247
+    },
+    {
+      "question": "Какой формат DICOM поддерживает экспорт SLIX?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 14.12516700111155
+    },
+    {
+      "question": "Which macOS release ended official support for triangle.py?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "corner.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 15.819082998859813
+    },
+    {
+      "question": "Какая точность hopit получена на наборе ImageNet?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 14.137874999505584
+    },
+    {
+      "question": "Какая библиотека самая быстрая?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 12.007249999442138
+    },
+    {
+      "question": "What is the optimal parameter value for the model?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          3
+        ]
+      ],
+      "quality": null,
+      "latency_ms": 13.890124999306863
+    },
+    {
+      "question": "Какие языки программирования использованы для реализации hopit?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "emcee.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 14.10799999939627
+    },
+    {
+      "question": "What do respondents map onto the discrete survey scale when they rate their own health?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.771209000784438
+    },
+    {
+      "question": "Какие особенности респондента, помимо культурных различий, могут влиять на выбор порогов между категориями шкалы?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 18.607500000143773
+    },
+    {
+      "question": "How do grip strength and education play different roles in the two sets of predictors for self-rated health?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 20.64750000135973
+    },
+    {
+      "question": "Which functions does hopit name for checking a fitted model and comparing fitted models?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 18.123624999134336
+    },
+    {
+      "question": "Куда можно включить взаимодействие между предикторами латентной величины и порогов в hopit?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17.990458998610848
+    },
+    {
+      "question": "What do zero and one represent on the standardized latent health index?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 15.669333000914776
+    },
+    {
+      "question": "How is a health coefficient converted into a disability weight and whose experience do these weights represent?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 18.40670900128316
+    },
+    {
+      "question": "Чем процентильная переклассификация Jürges отличается от второго метода, доступного в hopit?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.5
+      },
+      "latency_ms": 17.007374999593594
+    },
+    {
+      "question": "Как задаются среднее и ковариация распределения, из которого hopit получает новые коэффициенты для бутстрэпа?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.5
+      },
+      "latency_ms": 18.26854099999764
+    },
+    {
+      "question": "Which self-rated categories count as bad health in the confidence-interval example?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.83716700063087
+    },
+    {
+      "question": "В каком направлении искажают оценку распространённости плохого здоровья обе группы старше 80 лет в примере статьи?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "emcee.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 19.502667000779184
+    },
+    {
+      "question": "Could the healthsurvey example records be used to identify actual participants in SHARE?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 19.71400000002177
+    },
+    {
+      "question": "Which European Commission framework programmes primarily funded SHARE data collection?",
+      "mode": "hybrid_rerank",
+      "ranked": [
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "slix.pdf",
+          3
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          5
+        ],
+        [
+          "hopit.pdf",
+          4
+        ],
+        [
+          "hopit.pdf",
+          1
+        ],
+        [
+          "hopit.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          2
+        ],
+        [
+          "slix.pdf",
+          1
+        ],
+        [
+          "slix.pdf",
+          1
+        ]
+      ],
+      "quality": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 16.084000000773813
+    }
+  ],
+  "config": {
+    "dataset_sha256": "c8f1aa2e6f81e466ecc7de9ac8e8a9d4445c51477feba5c3a825e3e9c3484d55",
+    "database": "postgresql",
+    "embedding": "fastembed:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "reranker": "coverage",
+    "chunk_size": 1100,
+    "overlap": 160,
+    "questions": 54
+  }
+}

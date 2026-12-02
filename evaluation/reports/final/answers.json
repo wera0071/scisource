@@ -1,0 +1,499 @@
+[
+  {
+    "latency_ms": 3669.710042000588,
+    "answer": "Summary This Python module uses matplotlib (Hunter 2007) to visualize multidimensional samples using a scatterplot matrix. [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "11866658-5dde-4488-90d4-51fc901d99fc",
+        "document_title": "corner.py: Scatterplot matrices in Python",
+        "page": 1,
+        "chunk_id": "85a7ec82-42c1-4c16-9bab-656eee1f2217",
+        "quote": "Summary This Python module uses matplotlib (Hunter 2007) to visualize multidimensional samples using a scatterplot matrix.",
+        "file": "corner.pdf",
+        "matches_hit": true
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3652.9951659995277,
+    "cost": null,
+    "question": "Which plotting library does corner use?",
+    "expected": [
+      {
+        "file": "corner.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 6251.751959000103,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 6235.8085840005515,
+    "cost": null,
+    "question": "Какие проекции выборки позволяют увидеть ковариации?",
+    "expected": [
+      {
+        "file": "corner.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 2709.8279159999947,
+    "answer": "In these visualizations, each one- and two-dimensional pro- jection of the sample is plotted to reveal covariances. corner was originally conceived to display the results of Markov Chain Monte Carlo simulations and the defaults are chosen with this application in mind but it can be used for displaying many qualitatively different samples. [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "11866658-5dde-4488-90d4-51fc901d99fc",
+        "document_title": "corner.py: Scatterplot matrices in Python",
+        "page": 1,
+        "chunk_id": "85a7ec82-42c1-4c16-9bab-656eee1f2217",
+        "quote": "In these visualizations, each one- and two-dimensional pro- jection of the sample is plotted to reveal covariances. corner was originally conceived to display the results of Markov Chain Monte Carlo simulations and the defaults are chosen with this application in mind but it can be used for displaying many qualitatively different samples.",
+        "file": "corner.pdf",
+        "matches_hit": true
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2691.0367500004213,
+    "cost": null,
+    "question": "Для каких симуляций исходно выбрали настройки corner?",
+    "expected": [
+      {
+        "file": "corner.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 4036.7478749994916,
+    "answer": "Statistics and Computing, 18(4), 435–446. doi:10.1007/s11222-008-9104-9 Foreman-Mackey et al., (2019). emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC. [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 2,
+        "chunk_id": "5599b591-8cc5-45a3-83dc-c72dc7045316",
+        "quote": "Statistics and Computing, 18(4), 435–446. doi:10.1007/s11222-008-9104-9 Foreman-Mackey et al., (2019). emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC.",
+        "file": "emcee.pdf",
+        "matches_hit": true
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 4016.9022919999406,
+    "cost": null,
+    "question": "What class of Monte Carlo samplers does emcee implement?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3545.3834170002665,
+    "answer": "This has been a popular interface for applications in astrophysics because it is often non-trivial to implement realistic physics within the modeling frameworks required by other libraries. [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 1,
+        "chunk_id": "c5dce251-ca5b-4d9a-8da2-83f9b7fc8c35",
+        "quote": "This has been a popular interface for applications in astrophysics because it is often non-trivial to implement realistic physics within the modeling frameworks required by other libraries.",
+        "file": "emcee.pdf",
+        "matches_hit": true
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3526.9816250001895,
+    "cost": null,
+    "question": "Почему интерфейс emcee удобен для реалистичных физических моделей?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3800.5890420008654,
+    "answer": "When it was first released in 2012, the interface implemented in emcee was fundamentally different from the MCMC libraries that were popular at the time, such as PyMC, because it was specifically designed to work with “black box” models instead of structured graphical models. [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 1,
+        "chunk_id": "c5dce251-ca5b-4d9a-8da2-83f9b7fc8c35",
+        "quote": "When it was first released in 2012, the interface implemented in emcee was fundamentally different from the MCMC libraries that were popular at the time, such as PyMC, because it was specifically designed to work with “black box” models instead of structured graphical models.",
+        "file": "emcee.pdf",
+        "matches_hit": true
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3780.7659999998577,
+    "cost": null,
+    "question": "When was emcee first released?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 5830.13050000045,
+    "answer": "Originally, emcee implemented the affine-invariant “stretch move” proposed by Goodman & Weare (2010), but there are other ensemble proposals that can get better performance for certain applications. emcee now includes implementations of several other ensemble moves and an interface for defining custom proposals. [1]\n• The “differential evolution” and “differential evolution snooker update” moves (ter Braak, 2006; ter Braak & Vrugt, 2008), and • A “kernel density proposal” based on the implementation in the kombine library (Farr & Farr, 2015). emcee has been widely used and the original paper has been highly cited, but there have been many contributions from members of the community. [2]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 1,
+        "chunk_id": "c89eb573-e3f4-420c-a4cb-6a0310436459",
+        "quote": "Originally, emcee implemented the affine-invariant “stretch move” proposed by Goodman & Weare (2010), but there are other ensemble proposals that can get better performance for certain applications. emcee now includes implementations of several other ensemble moves and an interface for defining custom proposals.",
+        "file": "emcee.pdf",
+        "matches_hit": true
+      },
+      {
+        "label": "[2]",
+        "document_id": "4f1c46dc-3b32-47b5-990f-b4baf474527a",
+        "document_title": "emcee v3: A Python ensemble sampling toolkit for affine-invariant MCMC",
+        "page": 2,
+        "chunk_id": "1eada45b-8ff9-403f-a435-8a46792c5f1b",
+        "quote": "• The “differential evolution” and “differential evolution snooker update” moves (ter Braak, 2006; ter Braak & Vrugt, 2008), and • A “kernel density proposal” based on the implementation in the kombine library (Farr & Farr, 2015). emcee has been widely used and the original paper has been highly cited, but there have been many contributions from members of the community.",
+        "file": "emcee.pdf",
+        "matches_hit": true
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 5809.590124999886,
+    "cost": null,
+    "question": "Which ensemble moves are listed across the emcee v3 feature description?",
+    "expected": [
+      {
+        "file": "emcee.pdf",
+        "page": 1,
+        "alternative_pages": []
+      },
+      {
+        "file": "emcee.pdf",
+        "page": 2,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3387.7185410001402,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3369.1581250004674,
+    "cost": null,
+    "question": "What illumination geometry produces an SLI profile?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1,
+        "alternative_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "latency_ms": 3065.734291998524,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3044.982624998738,
+    "cost": null,
+    "question": "Какого пространственного разрешения достигает Scattered Light Imaging?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3966.984374999811,
+    "answer": "Here, we present the Scattered Light Imaging ToolboX (SLIX) – an open-source Python package that allows for the first time a fully automated evaluation of SLI measurements and the generation of different parameter maps (see Figure 2a-h) which reflect different characteristics of the SLI profiles: the average, the number of peaks, the average peak prominence, the average peak width, the distance between peaks, and the position of the peaks from which the in-plane direction angles of the nerve fibers are computed in regions with up to three crossing nerve fiber bundles. [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "16d9f97b-601c-4281-aa38-5407160e1190",
+        "document_title": "SLIX: A Python package for fully automated evaluation of Scattered Light Imaging measurements on brain tissue",
+        "page": 1,
+        "chunk_id": "3e9e786b-bccc-407e-b651-bbcabaeff476",
+        "quote": "Here, we present the Scattered Light Imaging ToolboX (SLIX) – an open-source Python package that allows for the first time a fully automated evaluation of SLI measurements and the generation of different parameter maps (see Figure 2a-h) which reflect different characteristics of the SLI profiles: the average, the number of peaks, the average peak prominence, the average peak width, the distance between peaks, and the position of the peaks from which the in-plane direction angles of the nerve fibers are computed in regions with up to three crossing nerve fiber bundles.",
+        "file": "slix.pdf",
+        "matches_hit": true
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3947.653499999433,
+    "cost": null,
+    "question": "Up to how many crossing fiber bundles can SLIX resolve directions for in the described maps?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3966.6208750004444,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3943.7953750002634,
+    "cost": null,
+    "question": "Why can coarse angular sampling distort a peak position, and how is it corrected in Figure 1?",
+    "expected": [
+      {
+        "file": "slix.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3163.3623329998954,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3144.582334000006,
+    "cost": null,
+    "question": "What is the measured speedup of emcee on an RTX 4090?",
+    "expected": []
+  },
+  {
+    "latency_ms": 2533.037916999092,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2519.341874998645,
+    "cost": null,
+    "question": "Какой формат DICOM поддерживает экспорт SLIX?",
+    "expected": []
+  },
+  {
+    "latency_ms": 3493.1148340001528,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3475.632207999297,
+    "cost": null,
+    "question": "Which macOS release ended official support for triangle.py?",
+    "expected": []
+  },
+  {
+    "latency_ms": 3070.61000000067,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3053.081874999407,
+    "cost": null,
+    "question": "Какая точность hopit получена на наборе ImageNet?",
+    "expected": []
+  },
+  {
+    "latency_ms": 2901.432415999807,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2887.134833001255,
+    "cost": null,
+    "question": "Какая библиотека самая быстрая?",
+    "expected": []
+  },
+  {
+    "latency_ms": 2908.1502919998456,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2891.57137499933,
+    "cost": null,
+    "question": "What is the optimal parameter value for the model?",
+    "expected": []
+  },
+  {
+    "latency_ms": 3253.801625000051,
+    "answer": "Не удалось подтвердить ответ цитатами из найденных фрагментов.",
+    "grounded": false,
+    "status": "unavailable",
+    "reason": "invalid_evidence",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3237.034167001184,
+    "cost": null,
+    "question": "Какие языки программирования использованы для реализации hopit?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3251.5049159992486,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3230.6872499993915,
+    "cost": null,
+    "question": "What do respondents map onto the discrete survey scale when they rate their own health?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 2501.932957999088,
+    "answer": "The thresholds that individuals use to categorize their true status by selecting a specific response option may be affected by the reference group chosen, their earlier life experiences, and cross- cultural differences in using scales. [1]",
+    "grounded": true,
+    "status": "answered",
+    "reason": null,
+    "citations": [
+      {
+        "label": "[1]",
+        "document_id": "10d9d1ac-90c1-4d3e-afd1-b36db23231cb",
+        "document_title": "hopit: An R Package for Analysis of Reporting Behavior Using Generalized Ordered Probit Models",
+        "page": 1,
+        "chunk_id": "9a90ae39-1c10-4c2e-b97c-c32d4207804b",
+        "quote": "The thresholds that individuals use to categorize their true status by selecting a specific response option may be affected by the reference group chosen, their earlier life experiences, and cross- cultural differences in using scales.",
+        "file": "hopit.pdf",
+        "matches_hit": true
+      }
+    ],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 2477.7847080003994,
+    "cost": null,
+    "question": "Какие особенности респондента, помимо культурных различий, могут влиять на выбор порогов между категориями шкалы?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3373.8591660003294,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3346.9277499989403,
+    "cost": null,
+    "question": "How do grip strength and education play different roles in the two sets of predictors for self-rated health?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 1,
+        "alternative_pages": []
+      },
+      {
+        "file": "hopit.pdf",
+        "page": 2,
+        "alternative_pages": []
+      }
+    ]
+  },
+  {
+    "latency_ms": 3568.189875000826,
+    "answer": "В найденных фрагментах недостаточно сведений для ответа.",
+    "grounded": false,
+    "status": "insufficient",
+    "reason": "model_refusal",
+    "citations": [],
+    "retrieval_mode": "hybrid",
+    "generation_ms": 3544.5863749991986,
+    "cost": null,
+    "question": "How is a health coefficient converted into a disability weight and whose experience do these weights represent?",
+    "expected": [
+      {
+        "file": "hopit.pdf",
+        "page": 2,
+        "alternative_pages": []
+      },
+      {
+        "file": "hopit.pdf",
+        "page": 3,
+        "alternative_pages": []
+      }
+    ]
+  }
+]
