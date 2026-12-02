@@ -1,12 +1,12 @@
 # SciSource
 
-Загрузите научную статью, найдите фрагменты на русском или английском и откройте PDF на странице, указанной в ответе. Для знакомства с сервисом в библиотеке есть кнопка «Загрузить коллекцию» с четырьмя статьями JOSS. Дождитесь статуса «В поиске», перейдите в «Поиск» и спросите «Which plotting library does corner use?».
+[English](README.md) · [Русский](README.ru.md)
 
-![Библиотека SciSource с четырьмя обработанными статьями](docs/interface.png)
+SciSource searches scientific papers in PDF format. Ask a question in English or Russian and follow the citations to the pages that support the answer. [Evaluation results](evaluation/heldout/README.md)
 
-## Запуск через Docker Compose
+## Quick start with Docker Compose
 
-Требуются Docker с Compose v2 и сеть для первой загрузки образов, пакетов и весов модели. Команды выполняются из корня репозитория.
+Run these commands from the repository root. You need Docker with Compose v2 and a network connection to download the images, packages and model weights on first use.
 
 ```sh
 cp .env.example .env
@@ -14,15 +14,40 @@ docker compose up --build -d
 curl http://localhost:8080/api/ready
 ```
 
-Откройте [локальную библиотеку](http://localhost:8080). При первом запуске дождитесь ответа `{"status":"ready"}`. Загрузка PDF запускает фоновое индексирование, статус виден в библиотеке. Контейнеры хранят PDF, векторы и скачанные модели в именованных томах. Для остановки выполните `docker compose down`.
+Wait for `{"status":"ready"}`, then open the [local library](http://localhost:8080). Uploading a PDF starts indexing in the background. The library shows each document’s status. Docker stores the PDFs, vectors and downloaded models in named volumes. To stop the service, run `docker compose down`.
 
-**Генерация ответов.** Укажите в `.env` адрес OpenAI-совместимого сервера в `LLM_BASE_URL` (включая `/v1`), установленную у него модель в `LLM_MODEL` и при необходимости ключ в `LLM_API_KEY`. Конфигурация-пример обращается к Ollama на компьютере пользователя. В стандартном режиме `LLM_ANSWER_STYLE=extractive` модель выбирает выдержки и отдельным запросом проверяет, отвечают ли они на вопрос. Ответ сохраняет язык источника. Для ответа своими словами включите `LLM_ANSWER_STYLE=synthesis`. Если Ollama уже установлен, загрузите модель командой `ollama pull qwen2.5:7b` и обеспечьте доступность сервера из backend-контейнера. После изменения параметров выполните `docker compose up -d backend`. При отключённой LLM поиск остаётся доступен, а экран вопроса показывает фрагменты и причину сбоя. Локальный encoder скачивает веса независимо от LLM.
+To try the four JOSS papers, click **Загрузить коллекцию** (Load collection). Once their status reads **В поиске** (Indexed), open **Поиск** (Search) and ask **“Which plotting library does corner use?”** Follow a citation to open the PDF at the cited page.
 
-**Поиск.** По умолчанию работает локальная многоязычная модель FastEmbed размерности 384. Для проверки интерфейса без скачивания весов можно до первой загрузки выставить `EMBEDDING_PROVIDER=hash`. Выбор `RERANKER=coverage` использует покрытие терминов запроса в коротких окнах. `RERANKER=cross_encoder` включает модель из `RERANKER_MODEL`. Остальные параметры, включая ограничения загрузки и таймаут генерации, перечислены в [.env.example](.env.example).
+## Architecture
 
-## Локальный запуск без Docker
+```mermaid
+flowchart LR
+    UI[React and Vite] --> API[FastAPI]
+    API --> DB[(PostgreSQL + pgvector)]
+    API --> PDF[(PDF storage)]
+    Worker[Background worker] --> PDF
+    Worker --> Parser[PyMuPDF and FastEmbed]
+    Parser --> DB
+    API --> Retrieval[FTS, cosine similarity, RRF and reranking]
+    Retrieval --> DB
+    API --> LLM[OpenAI-compatible LLM]
+```
 
-Требуются Python 3.12 и Node.js 22.12+ с npm. По умолчанию используется файл SQLite в каталоге backend. Для запуска с PostgreSQL 16+ задайте `DATABASE_URL` в формате `postgresql+psycopg://user:password@localhost:5432/scisource` и предоставьте пользователю БД возможность создать расширение vector. Локально переменные передаются через окружение процесса. Значения путей и сетевых имён в .env.example рассчитаны на Compose.
+The API and worker live in [backend/app](backend/app), and the web interface lives in [frontend/src](frontend/src). The [API reference](docs/api.md) covers request and response formats, errors and curl examples. See the [limitations](docs/limitations.md) for operational constraints and [SOURCES.md](demo_data/SOURCES.md) for the authors and licenses of the demo papers.
+
+![SciSource library with four indexed papers](docs/interface.png)
+
+## Configuration
+
+**Answer generation.** In `.env`, set `LLM_BASE_URL` to an OpenAI-compatible server URL including `/v1`, set `LLM_MODEL` to a model available on that server and provide `LLM_API_KEY` if required. The example configuration points to Ollama on the host computer. In the default `LLM_ANSWER_STYLE=extractive` mode, the model selects excerpts, then checks in a separate request whether they answer the question. The answer retains the language of the source. Set `LLM_ANSWER_STYLE=synthesis` for an answer in the model’s own words.
+
+If you already have Ollama installed, use `ollama pull qwen2.5:7b` to download the model and make the server reachable from the backend container. After changing the settings, run `docker compose up -d backend`. If the LLM is offline, search still works and the question view shows the retrieved excerpts and the reason generation failed. The local encoder downloads its weights separately from the LLM.
+
+**Search.** By default, FastEmbed runs a multilingual model locally and produces 384-dimensional vectors. To test the interface without downloading encoder weights, set `EMBEDDING_PROVIDER=hash` before the first upload. With `RERANKER=coverage`, the reranker scores short text windows by how many query terms they cover. Set `RERANKER=cross_encoder` to use the model named in `RERANKER_MODEL`. For upload limits, generation timeouts and other settings, see [.env.example](.env.example).
+
+## Run locally without Docker
+
+You need Python 3.12 and Node.js 22.12+ with npm. By default, the backend uses a SQLite file in the backend directory. To use PostgreSQL 16+, set `DATABASE_URL` in the form `postgresql+psycopg://user:password@localhost:5432/scisource` and give the database user permission to create the vector extension. For a local run, set variables in the process environment. The paths and hostnames in .env.example are for Compose.
 
 ```sh
 python3.12 -m venv .venv
@@ -32,7 +57,7 @@ cd backend
 ../.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
-Во втором терминале откройте каталог frontend и запустите Vite.
+In a second terminal, start Vite from the frontend directory.
 
 ```sh
 cd frontend
@@ -40,26 +65,9 @@ npm ci
 npm run dev
 ```
 
-Откройте адрес Vite, обычно [localhost:5173](http://localhost:5173). Запросы к `/api` проксируются на порт 8000. Интерактивная документация при таком запуске доступна по адресу [localhost:8000/docs](http://localhost:8000/docs).
+Open the URL Vite prints, usually [localhost:5173](http://localhost:5173). Vite proxies `/api` requests to port 8000. The backend serves the [interactive API documentation](http://localhost:8000/docs).
 
-## Устройство
-
-```mermaid
-flowchart LR
-    UI[React и Vite] --> API[FastAPI]
-    API --> DB[(PostgreSQL + pgvector)]
-    API --> PDF[(Хранилище PDF)]
-    Worker[Фоновый обработчик] --> PDF
-    Worker --> Parser[PyMuPDF и FastEmbed]
-    Parser --> DB
-    API --> Retrieval[FTS, cosine, RRF и reranking]
-    Retrieval --> DB
-    API --> LLM[OpenAI-совместимая LLM]
-```
-
-Код API и worker находится в [backend/app](backend/app), интерфейс — в [frontend/src](frontend/src). Контракты, форматы ошибок, примеры curl и ограничения описаны в [справочнике API](docs/api.md) и [ограничениях](docs/limitations.md). Авторы и лицензии демонстрационных статей указаны в [SOURCES.md](demo_data/SOURCES.md).
-
-## Проверки и оценка
+## Tests and evaluation
 
 ```sh
 (cd backend && ../.venv/bin/pytest -q && ../.venv/bin/ruff check app tests alembic)
@@ -67,8 +75,8 @@ flowchart LR
 (cd frontend && npx playwright install chromium --only-shell && npm run test:ui)
 ```
 
-Backend-тесты и Playwright используют отдельные временные библиотеки и тестовый LLM-адаптер. Для проверки PostgreSQL задайте `E2E_POSTGRES_ADMIN_URL` и `TEST_SEARCH_POSTGRES_URL` на тестовый сервер с правом создавать тестовые БД. Исходные данные эксперимента на живой модели, сравнение четырёх режимов и примеры ошибок доступны в [отчёте оценки](evaluation/README.md).
+The backend and Playwright tests use isolated temporary document libraries and a test LLM adapter. To test PostgreSQL, point `E2E_POSTGRES_ADMIN_URL` and `TEST_SEARCH_POSTGRES_URL` at a test server with credentials that can create test databases. The live-model data, comparison of four search modes and examples of errors are in the [development evaluation report](evaluation/README.md).
 
-На 54 размеченных вопросах dev-набора JOSS, использованного при исправлениях, гибридный поиск с реранжированием достиг Recall@5 0,979 и nDCG@10 0,910. Из 16 ответимых вопросов, выбранных для проверки живой Qwen 7B, сервис выдал 8 ответов. Все 9 ссылок в них вели к возвращённым фрагментам. На шести отрицательных вопросах зарегистрированы четыре явных отказа и две ошибки проверки цитат. Подробные результаты и неудачные конфигурации сохранены в [отчёте](evaluation/README.md).
+**JOSS development set.** The 54 annotated questions were used during system fixes. Hybrid search with reranking reached Recall@5 of 0.979 and nDCG@10 of 0.910. Of the 16 answerable questions selected for the live Qwen 7B check, the service answered 8. All 9 citations pointed to retrieved excerpts. The six unanswerable questions produced four explicit refusals and two citation validation errors. The report includes the unsuccessful configurations. [Full development results](evaluation/README.md)
 
-Независимый от этих исправлений прогон охватывает три новые статьи и 60 вопросов. Отчёт включает показатели поиска и двух локальных Qwen, исходные ответы, разбор ошибок и снимки интерфейса. [Исследовательский релиз](evaluation/heldout/README.md)
+**Held-out evaluation.** A separate run covered three new papers and 60 questions held out from those fixes. In the agent-reviewed grading, Qwen 7B gave 13 fully correct answers to the 45 answerable questions, and Qwen 1.5B gave one. The report includes retrieval metrics, results from two local Qwen models, raw answers, error analysis and screenshots of the working interface. [Research release](evaluation/heldout/README.md)
