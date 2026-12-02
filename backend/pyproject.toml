@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+addopts = "--basetemp=../.cache/pytest-tmp"
+cache_dir = "../.cache/pytest"
+
+[tool.ruff]
+cache-dir = "../.cache/ruff"
+target-version = "py312"
